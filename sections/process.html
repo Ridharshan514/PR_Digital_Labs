@@ -1,0 +1,172 @@
+<section id="process-section">
+  <div class="process-header container">
+    <div class="section-overline">// HOW WE WORK</div>
+    <h2 class="section-title">OUR PROCESS</h2>
+  </div>
+
+  <div class="process-track-container">
+    <div class="process-track">
+      
+      <!-- STEP 1 -->
+      <div class="process-step">
+        <div class="step-bg">01</div>
+        <i class="fas fa-search step-icon"></i>
+        <div class="step-label">STEP 01</div>
+        <h3 class="step-title">DISCOVER</h3>
+        <p class="step-desc">We dive deep into your business landscape, understanding your audience, competitors, and core objectives.</p>
+        <div class="dotted-line"></div>
+      </div>
+
+      <!-- STEP 2 -->
+      <div class="process-step">
+        <div class="step-bg">02</div>
+        <i class="fas fa-chess-knight step-icon"></i>
+        <div class="step-label">STEP 02</div>
+        <h3 class="step-title">STRATEGIZE</h3>
+        <p class="step-desc">Formulating a precise, targeted action plan tailored to position your brand for maximum market impact.</p>
+        <div class="dotted-line"></div>
+      </div>
+
+      <!-- STEP 3 -->
+      <div class="process-step">
+        <div class="step-bg">03</div>
+        <i class="fas fa-pen-nib step-icon"></i>
+        <div class="step-label">STEP 03</div>
+        <h3 class="step-title">DESIGN</h3>
+        <p class="step-desc">Crafting premium visual concepts, intuitive interfaces, and striking brand assets that turn heads.</p>
+        <div class="dotted-line"></div>
+      </div>
+
+      <!-- STEP 4 -->
+      <div class="process-step">
+        <div class="step-bg">04</div>
+        <i class="fas fa-code step-icon"></i>
+        <div class="step-label">STEP 04</div>
+        <h3 class="step-title">BUILD</h3>
+        <p class="step-desc">Our developers and creators bring the strategy and design to life with pixel-perfect execution.</p>
+        <div class="dotted-line"></div>
+      </div>
+
+      <!-- STEP 5 -->
+      <div class="process-step">
+        <div class="step-bg">05</div>
+        <i class="fas fa-rocket step-icon"></i>
+        <div class="step-label">STEP 05</div>
+        <h3 class="step-title">LAUNCH & GROW</h3>
+        <p class="step-desc">Deploying the project to the world, followed by data-driven marketing to scale your new digital empire.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<style>
+  #process-section {
+    position: relative;
+    background-color: var(--bg-primary);
+    overflow: hidden;
+  }
+
+  .process-header {
+    position: absolute;
+    top: 100px;
+    left: 0;
+    right: 0;
+    z-index: 10;
+  }
+
+  .process-track-container {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+  }
+
+  .process-track {
+    display: flex;
+    width: fit-content;
+    height: 100%;
+    align-items: center;
+    padding-left: 10vw;
+  }
+
+  .process-step {
+    position: relative;
+    padding: 80px 60px;
+    width: 500px;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .step-bg {
+    position: absolute;
+    bottom: 10%;
+    left: 20px;
+    font-family: var(--font-bebas);
+    font-size: 220px;
+    color: #FFFFFF;
+    opacity: 0.04;
+    line-height: 1;
+    pointer-events: none;
+  }
+
+  .step-icon {
+    font-size: 48px;
+    color: var(--blue-primary);
+    margin-bottom: 24px;
+    text-shadow: 0 0 20px rgba(0, 95, 255, 0.4);
+  }
+
+  .step-label {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    color: var(--blue-glow);
+    margin-bottom: 8px;
+    letter-spacing: 2px;
+  }
+
+  .step-title {
+    font-family: var(--font-bebas);
+    font-size: 56px;
+    color: #FFFFFF;
+    margin-bottom: 16px;
+    line-height: 1.1;
+  }
+
+  .step-desc {
+    font-family: var(--font-dm);
+    font-size: 16px;
+    color: var(--text-muted);
+    line-height: 1.6;
+    max-width: 320px;
+  }
+
+  .dotted-line {
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    height: 300px;
+    width: 2px;
+    background-image: linear-gradient(to bottom, var(--blue-border) 50%, transparent 50%);
+    background-size: 2px 16px;
+  }
+
+  @media (max-width: 768px) {
+    /* Mobile: keep horizontal side-by-side track, swipe to browse */
+    #process-section { height: auto; padding: 80px 0 100px; overflow: hidden; }
+    .process-header { position: relative; top: 0; margin-bottom: 40px; padding: 0 20px; }
+    .process-track-container { height: auto; display: block; overflow-x: auto; overflow-y: hidden; -webkit-overflow-scrolling: touch; scroll-snap-type: x mandatory; scrollbar-width: none; }
+    .process-track-container::-webkit-scrollbar { display: none; }
+    .process-track { flex-direction: row; padding-left: 20px; padding-right: 20px; width: max-content; height: auto; align-items: stretch; }
+    .process-step { width: 300px; height: auto; min-height: 420px; padding: 40px 28px; border-right: 1px dotted var(--blue-border); flex-shrink: 0; scroll-snap-align: start; }
+    .process-step:last-child { border-right: none; }
+    .dotted-line { display: none; }
+    .step-bg { bottom: 0; right: 0; left: auto; font-size: 120px; }
+    .step-icon { font-size: 36px; }
+    .step-title { font-size: 42px; }
+    .step-desc { font-size: 14px; max-width: 260px; }
+  }
+</style>

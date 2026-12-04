@@ -1,0 +1,11 @@
+{
+  "name": "pro-realtors-digital-labs",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/dev-server.mjs",
+    "build": "node scripts/build.mjs",
+    "build:dev": "node scripts/build.mjs"
+  }
+}

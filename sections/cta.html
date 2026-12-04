@@ -1,0 +1,110 @@
+<section id="cta">
+  <div class="mesh-bg"></div>
+  <div class="particles">
+    <div class="particle p1"></div>
+    <div class="particle p2"></div>
+    <div class="particle p3"></div>
+    <div class="particle p4"></div>
+    <div class="particle p5"></div>
+    <div class="particle p6"></div>
+  </div>
+
+  <div class="cta-inner container text-center">
+    <h2 class="cta-title glow-text">READY TO GO DIGITAL?</h2>
+    <p class="cta-subtext">Let's build something extraordinary together.</p>
+    
+    <div class="cta-buttons">
+      <a href="#contact" class="btn-primary large-btn">START YOUR PROJECT</a>
+      <a href="mailto:contact@example.com" class="btn-outline large-btn">BOOK A FREE CALL</a>
+    </div>
+  </div>
+</section>
+
+<style>
+  #cta {
+    padding: 140px 24px;
+    position: relative;
+    overflow: hidden;
+    border-top: 1px solid var(--blue-border);
+    border-bottom: 1px solid var(--blue-border);
+    box-shadow: inset 0 0 50px rgba(0, 95, 255, 0.1);
+  }
+
+  .mesh-bg {
+    position: absolute;
+    top: 0; left: 0; width: 200%; height: 200%;
+    background: 
+      radial-gradient(circle at 10% 20%, #050810 0%, transparent 40%),
+      radial-gradient(circle at 90% 80%, #0A0F2C 0%, transparent 40%),
+      radial-gradient(circle at 50% 50%, #001440 0%, transparent 60%);
+    z-index: 0;
+    animation: meshDistort 15s ease infinite alternate;
+  }
+
+  @keyframes meshDistort {
+    0% { transform: translate(0, 0) scale(1); }
+    100% { transform: translate(-10%, -10%) scale(1.1); }
+  }
+
+  .particles {
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    z-index: 1; pointer-events: none;
+  }
+
+  .particle {
+    position: absolute;
+    border-radius: 50%;
+    background: var(--blue-glow);
+    box-shadow: 0 0 10px var(--blue-glow);
+    animation: pulseParticle 4s infinite alternate;
+  }
+
+  .p1 { width: 4px; height: 4px; top: 20%; left: 15%; animation-delay: 0s; }
+  .p2 { width: 6px; height: 6px; top: 70%; left: 10%; animation-delay: 1s; }
+  .p3 { width: 3px; height: 3px; top: 40%; left: 80%; animation-delay: 0.5s; }
+  .p4 { width: 8px; height: 8px; top: 80%; left: 85%; animation-delay: 2s; }
+  .p5 { width: 5px; height: 5px; top: 10%; left: 60%; animation-delay: 1.5s; }
+  .p6 { width: 4px; height: 4px; top: 90%; left: 45%; animation-delay: 0.8s; }
+
+  @keyframes pulseParticle {
+    0% { opacity: 0.2; transform: scale(1); }
+    100% { opacity: 1; transform: scale(1.5); }
+  }
+
+  .cta-inner {
+    position: relative;
+    z-index: 2;
+  }
+
+  .cta-title {
+    font-family: var(--font-bebas);
+    font-size: clamp(56px, 8vw, 100px);
+    line-height: 1;
+    color: #FFF;
+    margin-bottom: 24px;
+  }
+
+  .cta-subtext {
+    font-family: var(--font-dm);
+    font-size: 20px;
+    color: var(--text-muted);
+    margin-bottom: 48px;
+  }
+
+  .cta-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+  }
+
+  .large-btn {
+    padding: 20px 40px;
+    font-size: 16px;
+  }
+
+  @media (max-width: 600px) {
+    .cta-buttons { flex-direction: column; }
+    .cta-title { margin-bottom: 16px; }
+  }
+</style>

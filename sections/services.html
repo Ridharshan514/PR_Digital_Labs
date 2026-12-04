@@ -1,0 +1,183 @@
+<section id="services" class="container">
+  <div class="section-header text-center">
+    <div class="section-overline">// WHAT WE DO</div>
+    <h2 class="section-title">OUR SERVICES</h2>
+    <div class="header-underline"></div>
+  </div>
+
+  <div class="services-grid">
+    <!-- Card 1 -->
+    <div class="service-card">
+      <div class="card-bg-number">01</div>
+      <i class="fas fa-globe card-icon"></i>
+      <h3 class="card-title">Website Creation</h3>
+      <p class="card-desc">High-performance, modern websites designed to convert visitors into loyal customers.</p>
+      <div class="card-arrow"><i class="fas fa-arrow-right"></i></div>
+    </div>
+    <!-- Card 2 -->
+    <div class="service-card">
+      <div class="card-bg-number">02</div>
+      <i class="fas fa-mobile-alt card-icon"></i>
+      <h3 class="card-title">Social Media Management</h3>
+      <p class="card-desc">Strategic content and community management to grow your audience and engagement.</p>
+      <div class="card-arrow"><i class="fas fa-arrow-right"></i></div>
+    </div>
+    <!-- Card 3 -->
+    <div class="service-card">
+      <div class="card-bg-number">03</div>
+      <i class="fas fa-paint-brush card-icon"></i>
+      <h3 class="card-title">Logo Design</h3>
+      <p class="card-desc">Memorable and impactful logos that capture the true essence of your brand.</p>
+      <div class="card-arrow"><i class="fas fa-arrow-right"></i></div>
+    </div>
+    <!-- Card 4 -->
+    <div class="service-card">
+      <div class="card-bg-number">04</div>
+      <i class="fas fa-id-card card-icon"></i>
+      <h3 class="card-title">Business Essentials</h3>
+      <p class="card-desc">Professional business cards and letterheads to make a lasting first impression.</p>
+      <div class="card-arrow"><i class="fas fa-arrow-right"></i></div>
+    </div>
+    <!-- Card 5 -->
+    <div class="service-card">
+      <div class="card-bg-number">05</div>
+      <i class="fas fa-layer-group card-icon"></i>
+      <h3 class="card-title">Full Brand Identity</h3>
+      <p class="card-desc">A cohesive visual identity system across all touchpoints for maximum resonance.</p>
+      <div class="card-arrow"><i class="fas fa-arrow-right"></i></div>
+    </div>
+    <!-- Card 6 -->
+    <div class="service-card">
+      <div class="card-bg-number">06</div>
+      <i class="fas fa-chart-line card-icon"></i>
+      <h3 class="card-title">Digital Marketing</h3>
+      <p class="card-desc">Data-driven marketing campaigns engineered for exponential business growth.</p>
+      <div class="card-arrow"><i class="fas fa-arrow-right"></i></div>
+    </div>
+  </div>
+</section>
+
+<style>
+  #services {
+    padding: 120px 24px;
+  }
+
+  .text-center {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .header-underline {
+    width: 0px;
+    height: 3px;
+    background: var(--blue-glow);
+    margin: 0 auto 60px auto;
+    transition: width 1s ease;
+  }
+
+  /* When scrolled into view, we could add a class to expand line */
+  #services.in-view .header-underline {
+    width: 60px;
+  }
+
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+  }
+
+  .service-card {
+    background-color: var(--bg-surface);
+    border: 1px solid var(--blue-border);
+    padding: 40px 32px;
+    border-radius: 12px;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.4s ease;
+    opacity: 0; /* Animated by GSAP */
+    transform: translateY(60px);
+  }
+
+  .card-bg-number {
+    position: absolute;
+    bottom: -20px;
+    right: 16px;
+    font-family: var(--font-bebas);
+    font-size: 140px;
+    opacity: 0.04;
+    color: #FFFFFF;
+    line-height: 1;
+    z-index: 0;
+    transition: all 0.4s ease;
+  }
+
+  .card-icon {
+    font-size: 32px;
+    color: var(--blue-primary);
+    margin-bottom: 20px;
+    position: relative;
+    z-index: 1;
+    transition: transform 0.4s ease;
+  }
+
+  .card-title {
+    font-family: var(--font-syne);
+    font-size: 18px;
+    font-weight: 700;
+    color: #FFFFFF;
+    margin-bottom: 12px;
+    position: relative;
+    z-index: 1;
+  }
+
+  .card-desc {
+    font-family: var(--font-dm);
+    font-size: 15px;
+    color: var(--text-muted);
+    line-height: 1.6;
+    position: relative;
+    z-index: 1;
+  }
+
+  .card-arrow {
+    position: absolute;
+    bottom: 40px;
+    right: 32px;
+    color: var(--blue-glow);
+    font-size: 20px;
+    opacity: 0;
+    transform: translateX(-20px);
+    transition: all 0.4s ease;
+    z-index: 1;
+  }
+
+  .service-card:hover {
+    border-color: var(--blue-glow);
+    box-shadow: 0 0 30px rgba(0, 100, 255, 0.3);
+    transform: translateY(-12px) !important; /* using !important to override GSAP state slightly, or GSAP sets inline styles */
+  }
+
+  .service-card:hover .card-icon {
+    transform: rotate(5deg) scale(1.1);
+  }
+
+  .service-card:hover .card-arrow {
+    opacity: 1;
+    transform: translateX(0);
+  }
+
+  .service-card:hover .card-bg-number {
+    opacity: 0.08;
+    color: var(--blue-glow);
+  }
+
+  @media (max-width: 992px) {
+    .services-grid { grid-template-columns: repeat(2, 1fr); }
+  }
+
+  @media (max-width: 600px) {
+    .services-grid { grid-template-columns: 1fr; }
+  }
+</style>

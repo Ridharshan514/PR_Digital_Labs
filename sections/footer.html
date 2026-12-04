@@ -1,0 +1,224 @@
+<footer id="footer">
+  <div class="footer-top-line"></div>
+  
+  <div class="container">
+    <div class="footer-grid">
+      
+      <!-- COL 1 -->
+      <div class="footer-col brand-col">
+        <div class="footer-logo">PRDL</div>
+        <div class="footer-logo-sub">PRO REALTORS DIGITAL LABS</div>
+        <div class="footer-tagline">"We Build Digital Empires"</div>
+        <p class="footer-desc">Your strategic partner in navigating and dominating the digital landscape. Est. 2024.</p>
+      </div>
+
+      <!-- COL 2 -->
+      <div class="footer-col">
+        <h4 class="footer-heading">SERVICES</h4>
+        <ul class="footer-links">
+          <li><a href="#">Web Design</a></li>
+          <li><a href="#">Social Media</a></li>
+          <li><a href="#">Logo Design</a></li>
+          <li><a href="#">Business Cards</a></li>
+          <li><a href="#">Brand Identity</a></li>
+          <li><a href="#">Digital Marketing</a></li>
+        </ul>
+      </div>
+
+      <!-- COL 3 -->
+      <div class="footer-col">
+        <h4 class="footer-heading">COMPANY</h4>
+        <ul class="footer-links">
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Our Work</a></li>
+          <li><a href="#">Process</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- COL 4 -->
+      <div class="footer-col">
+        <h4 class="footer-heading">STAY UPDATED</h4>
+        <p class="newsletter-sub">Subscribe to our newsletter for the latest digital trends and agency news.</p>
+        <form class="newsletter-form">
+          <input type="email" placeholder="Email Address" required>
+          <button type="submit" class="btn-primary compact-btn">SUBSCRIBE</button>
+        </form>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <div class="copyright">&copy; 2024 Pro Realtors Digital Labs. All rights reserved.</div>
+      <div class="legal-links">
+        <a href="#">Privacy Policy</a>
+        <span class="separator">|</span>
+        <a href="#">Terms of Service</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<style>
+  #footer {
+    background-color: #030508;
+    padding: 80px 0 32px;
+    position: relative;
+  }
+
+  .footer-top-line {
+    position: absolute;
+    top: 0; left: 0;
+    height: 2px;
+    width: 0%; /* Add GSAP to animate to 100% on enter */
+    background: linear-gradient(to right, var(--blue-primary), var(--blue-glow), transparent);
+    animation: expandLine 2s forwards ease-out;
+  }
+
+  /* Basic fallback animation if GSAP not bound specifically */
+  @keyframes expandLine { to { width: 100%; } }
+
+  .footer-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1.5fr;
+    gap: 40px;
+    margin-bottom: 60px;
+  }
+
+  .footer-col {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .footer-logo {
+    font-family: var(--font-bebas);
+    font-size: 48px;
+    color: var(--blue-glow);
+    text-shadow: 0 0 15px rgba(0, 207, 255, 0.4);
+    line-height: 1;
+  }
+
+  .footer-logo-sub {
+    font-family: var(--font-mono);
+    font-size: 10px;
+    color: var(--text-muted);
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+  }
+
+  .footer-tagline {
+    font-family: var(--font-dm);
+    font-style: italic;
+    color: var(--text-muted);
+    font-size: 15px;
+    margin-bottom: 16px;
+  }
+
+  .footer-desc {
+    font-family: var(--font-dm);
+    font-size: 14px;
+    color: var(--text-muted);
+    line-height: 1.6;
+    max-width: 250px;
+  }
+
+  .footer-heading {
+    font-family: var(--font-syne);
+    font-weight: 700;
+    font-size: 14px;
+    color: var(--blue-primary);
+    margin-bottom: 24px;
+    letter-spacing: 1px;
+  }
+
+  .footer-links {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .footer-links a {
+    text-decoration: none;
+    font-family: var(--font-dm);
+    font-size: 14px;
+    color: var(--text-primary);
+    transition: all 0.3s;
+    display: inline-block;
+  }
+
+  .footer-links a:hover {
+    color: var(--blue-glow);
+    transform: translateX(4px);
+  }
+
+  .newsletter-sub {
+    font-family: var(--font-dm);
+    font-size: 14px;
+    color: var(--text-muted);
+    line-height: 1.6;
+    margin-bottom: 16px;
+  }
+
+  .newsletter-form {
+    display: flex;
+    gap: 8px;
+  }
+
+  .newsletter-form input {
+    flex: 1;
+    background: rgba(255,255,255,0.05);
+    border: 1px solid var(--blue-border);
+    padding: 12px 16px;
+    color: #FFF;
+    font-family: var(--font-dm);
+    font-size: 14px;
+    border-radius: 4px;
+    outline: none;
+  }
+
+  .newsletter-form input:focus {
+    border-color: var(--blue-glow);
+  }
+
+  .compact-btn {
+    padding: 12px 16px;
+    font-size: 12px;
+    border-radius: 4px;
+  }
+
+  .footer-bottom {
+    border-top: 1px solid var(--blue-border);
+    padding-top: 32px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .copyright, .legal-links a, .separator {
+    font-family: var(--font-dm);
+    font-size: 13px;
+    color: var(--text-muted);
+    text-decoration: none;
+  }
+
+  .legal-links a:hover {
+    color: var(--blue-glow);
+  }
+
+  .separator {
+    margin: 0 8px;
+  }
+
+  @media (max-width: 900px) {
+    .footer-grid { grid-template-columns: 1fr 1fr; }
+  }
+
+  @media (max-width: 600px) {
+    .footer-grid { grid-template-columns: 1fr; gap: 40px; }
+    .footer-bottom { flex-direction: column; gap: 16px; text-align: center; }
+    .newsletter-form { flex-direction: column; }
+  }
+</style>

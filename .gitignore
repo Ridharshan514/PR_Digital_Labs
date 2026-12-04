@@ -1,0 +1,46 @@
+# Build output
+dist/
+
+# Dependencies
+node_modules/
+
+# Environment files & local secrets
+.env
+.env.*
+!.env.example
+
+# Python / test caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# IDEs and editors
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+desktop.ini
+
+# Temp, logs & backup files
+*.bak
+*.tmp
+*.log
+scratch/
+scratch_*
+
+# Local business documents
+*.pdf
+*.docx
+*.xlsx
+*.doc

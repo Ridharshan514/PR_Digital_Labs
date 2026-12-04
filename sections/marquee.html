@@ -1,0 +1,69 @@
+<div class="marquee-wrapper">
+  <div class="marquee-row marquee-1">
+    <div class="marquee-content left-scroll">
+      WEBSITE DESIGN ✦ SOCIAL MEDIA ✦ LOGO CREATION ✦ BUSINESS CARDS ✦ LETTERHEADS ✦ BRAND IDENTITY ✦ DIGITAL MARKETING ✦ UI/UX DESIGN ✦ WEBSITE DESIGN ✦ SOCIAL MEDIA ✦ LOGO CREATION ✦ BUSINESS CARDS ✦ LETTERHEADS ✦ BRAND IDENTITY ✦ DIGITAL MARKETING ✦ UI/UX DESIGN ✦
+    </div>
+  </div>
+  
+  <div class="marquee-row marquee-2">
+    <div class="marquee-content right-scroll">
+      WEBSITE DESIGN ✦ SOCIAL MEDIA ✦ LOGO CREATION ✦ BUSINESS CARDS ✦ LETTERHEADS ✦ BRAND IDENTITY ✦ DIGITAL MARKETING ✦ UI/UX DESIGN ✦ WEBSITE DESIGN ✦ SOCIAL MEDIA ✦ LOGO CREATION ✦ BUSINESS CARDS ✦ LETTERHEADS ✦ BRAND IDENTITY ✦ DIGITAL MARKETING ✦ UI/UX DESIGN ✦
+    </div>
+  </div>
+</div>
+
+<style>
+  .marquee-wrapper {
+    transform: skewY(-1.5deg);
+    margin: -10px 0;
+    position: relative;
+    z-index: 2;
+    overflow: hidden;
+  }
+
+  .marquee-row {
+    height: 50px;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    white-space: nowrap;
+  }
+
+  .marquee-content {
+    font-family: var(--font-bebas);
+    font-size: 18px;
+    letter-spacing: 3px;
+    display: inline-block;
+    padding-left: 100%; /* Start offscreen */
+  }
+
+  .marquee-1 {
+    background-color: var(--blue-primary);
+  }
+
+  .marquee-1 .marquee-content {
+    color: #FFFFFF;
+    animation: scrollLeft 30s linear infinite;
+  }
+
+  .marquee-2 {
+    background-color: #0D1117;
+    border-top: 1px solid var(--blue-border);
+    border-bottom: 1px solid var(--blue-border);
+  }
+
+  .marquee-2 .marquee-content {
+    color: var(--blue-glow);
+    animation: scrollRight 30s linear infinite;
+  }
+
+  @keyframes scrollLeft {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-100%); }
+  }
+
+  @keyframes scrollRight {
+    0% { transform: translateX(-100%); }
+    100% { transform: translateX(0); }
+  }
+</style>

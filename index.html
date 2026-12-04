@@ -1,0 +1,3768 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pro Realtors Digital Labs | We Build Digital Empires</title>
+    <meta name="description" content="Pro Realtors Digital Labs builds digital empires for real estate pros with premium website design, branding, and marketing services.">
+    <meta name="keywords" content="digital agency, website design, brand identity, social media management, logo design, digital marketing, real estate marketing, pro realtors digital labs">
+    <meta name="author" content="Pro Realtors Digital Labs">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://prorealtors.web.lk/">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Pro Realtors Digital Labs | We Build Digital Empires">
+    <meta property="og:description" content="Premium digital agency — websites, branding, social media & more. Your strategic partner in navigating and dominating the digital landscape.">
+    <meta property="og:image" content="https://prorealtors.web.lk/images/logo.png">
+    <meta property="og:url" content="https://prorealtors.web.lk/">
+    <meta property="og:site_name" content="Pro Realtors Digital Labs">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Pro Realtors Digital Labs | We Build Digital Empires">
+    <meta name="twitter:description" content="Premium digital agency — websites, branding, social media & more.">
+    <meta name="twitter:image" content="images/logo.png">
+
+    <link rel="icon" type="image/png" href="favicon.png">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/global.css?v=3.0">
+    
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- JSON-LD LocalBusiness Schema Markup -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfessionalService",
+      "name": "Pro Realtors Digital Labs",
+      "image": "https://www.prdlabs.com/images/logo.png",
+      "url": "https://www.prdlabs.com",
+      "telephone": "+94XXXXXXXXX",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "LK"
+      },
+      "priceRange": "$$",
+      "description": "Pro Realtors Digital Labs is a premium digital agency specializing in website design, brand identity, logo creation, social media management, and digital marketing."
+    }
+    </script>
+</head>
+<body>
+    <div id="scroll-progress"></div>
+    <div id="cursor-outer"></div>
+    <div id="cursor-inner"></div>
+
+<div id="preloader">
+  <div class="preloader-content">
+    <div class="preloader-logo-wrap">
+      <img src="images/logo.png" alt="Pro Realtors Digital Labs" class="preloader-logo-img">
+    </div>
+    <div class="preloader-progress-wrapper">
+      <div id="preloader-bar"></div>
+    </div>
+    <div class="preloader-text">
+      INITIALIZING DIGITAL LAB...<span class="blink">|</span>
+    </div>
+  </div>
+</div>
+
+<style>
+  #preloader {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: var(--bg-primary);
+    z-index: 99999;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .preloader-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 32px;
+  }
+
+  /* logo-wrap handled by global.css — preloader uses .preloader-logo-img */
+
+
+  .preloader-progress-wrapper {
+    width: 300px;
+    height: 3px;
+    background-color: rgba(255, 255, 255, 0.1);
+    position: relative;
+    overflow: hidden;
+  }
+
+  #preloader-bar {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(to right, var(--blue-primary), var(--blue-glow));
+    animation: fillProgress 2.5s forwards cubic-bezier(0.8, 0, 0.2, 1);
+  }
+
+  @keyframes fillProgress {
+    0% { width: 0%; }
+    20% { width: 10%; }
+    50% { width: 45%; }
+    80% { width: 80%; }
+    100% { width: 100%; }
+  }
+
+  .preloader-text {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    color: var(--text-muted);
+    letter-spacing: 2px;
+  }
+
+  .blink {
+    animation: blinkCursor 1s infinite step-end;
+  }
+
+  @keyframes blinkCursor {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0; }
+  }
+</style>
+
+
+<nav id="navbar">
+  <div class="container navbar-container">
+    
+    <div class="nav-left">
+      <a href="#hero" class="nav-logo">
+        <img src="images/logo.png" alt="Pro Realtors Digital Labs Logo" class="nav-logo-img">
+      </a>
+    </div>
+
+    <div class="nav-center desktop-only">
+      <ul class="nav-links">
+        <li><a href="#hero" class="active">HOME</a></li>
+        <li><a href="#portfolio">PORTFOLIO</a></li>
+        <li><a href="#process-section">PROCESS</a></li>
+        <li><a href="#pricing">PRICING</a></li>
+        <li><a href="#services">SERVICES</a></li>
+        <li><a href="#testimonials">TESTIMONIALS</a></li>
+        <li><a href="#contact">CONTACT</a></li>
+      </ul>
+    </div>
+
+    <div class="nav-right desktop-only">
+      <a href="#contact" class="btn-outline">START PROJECT</a>
+    </div>
+
+    <div class="mobile-only hamburger" onclick="toggleMobileMenu()" role="button" tabindex="0" aria-label="Open menu" aria-controls="mobile-menu" aria-expanded="false">
+      <i class="fas fa-bars" aria-hidden="true"></i>
+    </div>
+  </div>
+</nav>
+
+<!-- Mobile Overlay Menu -->
+<div id="mobile-menu" class="mobile-menu-overlay">
+  <div class="close-menu" onclick="toggleMobileMenu()" role="button" tabindex="0" aria-label="Close menu">
+    <i class="fas fa-times" aria-hidden="true"></i>
+  </div>
+  <div class="mobile-menu-logo">
+    <img src="images/logo.png" alt="Pro Realtors Digital Labs" class="mobile-logo-img">
+  </div>
+  <ul class="mobile-nav-links">
+    <li><a href="#hero" onclick="toggleMobileMenu()">HOME</a></li>
+    <li><a href="#portfolio" onclick="toggleMobileMenu()">PORTFOLIO</a></li>
+    <li><a href="#process-section" onclick="toggleMobileMenu()">PROCESS</a></li>
+    <li><a href="#pricing" onclick="toggleMobileMenu()">PRICING</a></li>
+    <li><a href="#services" onclick="toggleMobileMenu()">SERVICES</a></li>
+    <li><a href="#testimonials" onclick="toggleMobileMenu()">TESTIMONIALS</a></li>
+    <li><a href="#contact" onclick="toggleMobileMenu()">CONTACT</a></li>
+  </ul>
+</div>
+
+<style>
+  #navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 9000;
+    padding: 20px 0;
+    transition: all 0.3s ease;
+  }
+
+  #navbar.scrolled {
+    background-color: rgba(5, 8, 16, 0.95);
+    backdrop-filter: blur(20px);
+    border-bottom: 1px solid var(--blue-border);
+    padding: 15px 0;
+  }
+
+  .navbar-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .nav-logo {
+    text-decoration: none;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .logo-text {
+    font-family: var(--font-bebas);
+    font-size: 28px;
+    color: var(--blue-glow);
+    text-shadow: 0 0 10px rgba(0, 207, 255, 0.4);
+    line-height: 1;
+  }
+
+  .logo-subtext {
+    font-family: var(--font-mono);
+    font-size: 9px;
+    color: var(--text-muted);
+    letter-spacing: 1px;
+    margin-top: 2px;
+  }
+
+  .nav-links {
+    list-style: none;
+    display: flex;
+    gap: 32px;
+  }
+
+  .nav-links a {
+    font-family: var(--font-syne);
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #FFFFFF;
+    text-decoration: none;
+    position: relative;
+    display: inline-block;
+    overflow: hidden;
+  }
+
+  .nav-links a::after {
+    content: attr(data-text);
+    position: absolute;
+    left: 0;
+    top: 100%;
+    color: var(--blue-primary);
+    transition: transform 0.3s ease;
+  }
+
+  .nav-links a:hover {
+    color: var(--blue-primary);
+    transform: translateY(-2px);
+  }
+
+  .nav-links a.active {
+    color: var(--blue-primary);
+  }
+
+  .desktop-only {
+    display: flex;
+  }
+
+  .mobile-only {
+    display: none;
+  }
+
+  .hamburger {
+    color: #FFF;
+    font-size: 24px;
+    padding: 12px;
+    cursor: pointer;
+    margin-right: -12px; /* Pull it slightly to align with container edge */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: color 0.3s ease;
+  }
+  .hamburger:hover {
+    color: var(--blue-glow);
+  }
+
+  /* Mobile Overlay */
+  .mobile-menu-overlay {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 100vw;
+    height: 100vh;
+    background-color: rgba(5, 8, 16, 0.98);
+    backdrop-filter: blur(10px);
+    z-index: 9001;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    transition: right 0.4s ease;
+  }
+
+  .mobile-menu-overlay.open {
+    right: 0;
+  }
+
+  .close-menu {
+    position: absolute;
+    top: 30px;
+    right: 30px;
+    font-size: 30px;
+    color: #FFF;
+  }
+
+  .mobile-nav-links {
+    list-style: none;
+    text-align: center;
+  }
+
+  .mobile-nav-links li {
+    margin: 20px 0;
+    opacity: 0;
+    transform: translateX(20px);
+    transition: all 0.3s ease;
+  }
+
+  .mobile-menu-overlay.open .mobile-nav-links li {
+    opacity: 1;
+    transform: translateX(0);
+  }
+
+  .mobile-nav-links a {
+    font-family: var(--font-bebas);
+    font-size: 40px;
+    color: #FFF;
+    text-decoration: none;
+  }
+
+  @media (max-width: 992px) {
+    .desktop-only { display: none; }
+    .mobile-only { display: block; }
+  }
+</style>
+
+<script>
+  function toggleMobileMenu() {
+    const menu = document.getElementById('mobile-menu');
+    menu.classList.toggle('open');
+  }
+</script>
+
+
+<section id="hero">
+  <canvas id="hero-canvas"></canvas>
+  
+  <div class="hero-content container">
+    <div class="section-overline">[ DIGITAL AGENCY EST. 2024 ]</div>
+    
+    <h1>
+      <div class="line1" id="scramble-line1">WE BUILD</div>
+      <div class="line2 glitch-text" id="scramble-line2">DIGITAL</div>
+      <div class="line3" id="scramble-line3">EMPIRES</div>
+    </h1>
+    
+    <div class="section-subtitle">Websites &middot; Branding &middot; Social Media &middot; Business Identity</div>
+    
+    <div class="hero-buttons">
+      <a href="#services" class="btn-primary">EXPLORE SERVICES</a>
+      <a href="#portfolio" class="btn-outline">VIEW OUR WORK</a>
+    </div>
+  </div>
+
+  <div class="scroll-indicator">
+    <div class="chevron"></div>
+    <div class="scroll-text">SCROLL TO EXPLORE</div>
+  </div>
+
+  <!-- New 3D Decor Elements -->
+  <div class="interaction-hint">
+    <i class="fas fa-hand-pointer"></i> DRAG TO EXPLORE &middot; CLICK TO INTERACT
+  </div>
+
+  <div class="live-stats-ticker">
+    <span id="stat-obj">OBJECTS: 3,247</span> &mdash; 
+    <span id="stat-poly">POLYGONS: 18,429</span> &mdash; 
+    <span id="stat-fps">FPS: 60</span>
+  </div>
+
+  <div class="corner-decor top-left"></div>
+  <div class="corner-decor top-right"></div>
+  <div class="corner-decor bottom-left"></div>
+  <div class="corner-decor bottom-right"></div>
+
+  <div class="scroll-depth-indicator desktop-only">
+    <div class="depth-label">DEPTH</div>
+    <div class="depth-line">
+      <div class="depth-dot" id="hero-depth-dot"></div>
+    </div>
+  </div>
+</section>
+
+<style>
+  #hero {
+    height: 100vh;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  #hero-canvas {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+  }
+
+  .hero-content {
+    z-index: 1;
+    text-align: center;
+    pointer-events: auto;
+  }
+
+  #hero h1 {
+    font-family: var(--font-bebas);
+    font-size: clamp(44px, 10vw, 140px);
+    line-height: 0.95;
+    margin: 20px 0;
+    color: #FFFFFF;
+  }
+
+  #hero h1 .line2 {
+    color: var(--blue-glow);
+    text-shadow: 0 0 30px rgba(0, 207, 255, 0.4);
+    position: relative;
+    display: inline-block;
+  }
+
+  .hero-buttons {
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+    margin-top: 40px;
+  }
+
+  .scroll-indicator {
+    position: absolute;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    z-index: 1;
+  }
+
+  .chevron {
+    width: 20px;
+    height: 20px;
+    border-right: 2px solid var(--blue-glow);
+    border-bottom: 2px solid var(--blue-glow);
+    transform: rotate(45deg);
+    animation: bounce 2s infinite;
+    margin-bottom: 8px;
+  }
+
+  @keyframes bounce {
+    0%, 20%, 50%, 80%, 100% { transform: translateY(0) rotate(45deg); }
+    40% { transform: translateY(-10px) rotate(45deg); }
+    60% { transform: translateY(-5px) rotate(45deg); }
+  }
+
+  .scroll-text {
+    font-family: var(--font-syne);
+    font-size: 11px;
+    color: var(--text-muted);
+    letter-spacing: 1px;
+  }
+
+  .glitch {
+    animation: glitchAnim 0.3s cubic-bezier(.25, .46, .45, .94) both infinite;
+  }
+
+  @keyframes glitchAnim {
+    0% { transform: translate(0); }
+    20% { transform: translate(-3px, 3px); clip-path: polygon(0 0, 100% 0, 100% 33%, 0 33%); }
+    40% { transform: translate(-3px, -3px); clip-path: polygon(0 33%, 100% 33%, 100% 66%, 0 66%); }
+    60% { transform: translate(3px, 3px); clip-path: polygon(0 66%, 100% 66%, 100% 100%, 0 100%); }
+    80% { transform: translate(3px, -3px); clip-path: polygon(0 0, 100% 0, 100% 33%, 0 33%); }
+    100% { transform: translate(0); }
+  }
+
+  /* NEW 3D DECOR STYLES */
+  .interaction-hint {
+    position: absolute;
+    bottom: 30px;
+    left: 30px;
+    font-family: var(--font-mono);
+    font-size: 10px;
+    color: var(--text-muted);
+    letter-spacing: 1px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    z-index: 2;
+    animation: fadeOutHint 0.5s 4s forwards;
+    pointer-events: none;
+  }
+  @keyframes fadeOutHint {
+    to { opacity: 0; }
+  }
+  .interaction-hint i {
+    color: var(--blue-glow);
+    animation: pulseHand 1.5s infinite alternate;
+  }
+  @keyframes pulseHand {
+    to { transform: scale(1.3); opacity: 0.7; }
+  }
+
+  .live-stats-ticker {
+    position: absolute;
+    bottom: 30px;
+    right: 30px;
+    font-family: var(--font-mono);
+    font-size: 10px;
+    color: var(--blue-primary);
+    z-index: 2;
+    display: flex;
+    gap: 8px;
+    pointer-events: none;
+  }
+
+  .corner-decor {
+    position: absolute;
+    width: 40px;
+    height: 40px;
+    color: var(--blue-primary);
+    opacity: 0.4;
+    z-index: 2;
+    animation: pulseCorner 3s infinite alternate;
+    pointer-events: none;
+  }
+  @keyframes pulseCorner {
+    0%, 100% { opacity: 0.4; }
+    50% { opacity: 0.7; }
+  }
+  .top-left { top: 30px; left: 30px; border-top: 2px solid currentColor; border-left: 2px solid currentColor; }
+  .top-right { top: 30px; right: 30px; border-top: 2px solid currentColor; border-right: 2px solid currentColor; }
+  .bottom-left { bottom: 30px; left: 30px; border-bottom: 2px solid currentColor; border-left: 2px solid currentColor; }
+  .bottom-right { bottom: 30px; right: 30px; border-bottom: 2px solid currentColor; border-right: 2px solid currentColor; }
+
+  .scroll-depth-indicator {
+    position: absolute;
+    right: 30px;
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+    z-index: 2;
+    pointer-events: none;
+  }
+  .depth-label {
+    font-family: var(--font-mono);
+    font-size: 9px;
+    color: var(--blue-glow);
+    transform: rotate(90deg);
+    letter-spacing: 2px;
+  }
+  .depth-line {
+    width: 1px;
+    height: 120px;
+    background: rgba(0, 95, 255, 0.2);
+    position: relative;
+  }
+  .depth-dot {
+    position: absolute;
+    top: 0%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: var(--blue-glow);
+    box-shadow: 0 0 8px var(--blue-glow);
+  }
+
+  @media (max-width: 768px) {
+    .corner-decor { display: none; }
+    .scroll-depth-indicator { display: none; }
+    .live-stats-ticker { bottom: 15px; right: 15px; font-size: 8px; flex-direction: column; gap: 4px; text-align: right; }
+    .interaction-hint { bottom: 15px; left: 15px; }
+  }
+  
+  @media (max-width: 600px) {
+    .hero-buttons {
+      flex-direction: column;
+    }
+  }
+</style>
+
+<script>
+  // Live stats randomizer loop
+  setInterval(() => {
+    const objEl = document.getElementById('stat-obj');
+    const polyEl = document.getElementById('stat-poly');
+    const fpsEl = document.getElementById('stat-fps');
+    if(objEl && polyEl && fpsEl) {
+      const bObj = 3247; 
+      const bPoly = 18429;
+      objEl.innerHTML = 'OBJECTS: ' + (bObj + Math.floor(Math.random()*10 - 5)).toLocaleString();
+      polyEl.innerHTML = 'POLYGONS: ' + (bPoly + Math.floor(Math.random()*50 - 25)).toLocaleString();
+      fpsEl.innerHTML = 'FPS: ' + (Math.random() > 0.8 ? 59 : 60);
+    }
+  }, 500);
+</script>
+
+
+<div class="marquee-wrapper">
+  <div class="marquee-row marquee-1">
+    <div class="marquee-track">
+      <span class="marquee-item">WEBSITE DESIGN ✦ SOCIAL MEDIA ✦ LOGO CREATION ✦ BUSINESS CARDS ✦ LETTERHEADS ✦ BRAND IDENTITY ✦ DIGITAL MARKETING ✦ UI/UX DESIGN ✦&nbsp;</span>
+      <span class="marquee-item" aria-hidden="true">WEBSITE DESIGN ✦ SOCIAL MEDIA ✦ LOGO CREATION ✦ BUSINESS CARDS ✦ LETTERHEADS ✦ BRAND IDENTITY ✦ DIGITAL MARKETING ✦ UI/UX DESIGN ✦&nbsp;</span>
+    </div>
+  </div>
+  <div class="marquee-row marquee-2">
+    <div class="marquee-track reverse">
+      <span class="marquee-item">WEBSITE DESIGN ✦ SOCIAL MEDIA ✦ LOGO CREATION ✦ BUSINESS CARDS ✦ LETTERHEADS ✦ BRAND IDENTITY ✦ DIGITAL MARKETING ✦ UI/UX DESIGN ✦&nbsp;</span>
+      <span class="marquee-item" aria-hidden="true">WEBSITE DESIGN ✦ SOCIAL MEDIA ✦ LOGO CREATION ✦ BUSINESS CARDS ✦ LETTERHEADS ✦ BRAND IDENTITY ✦ DIGITAL MARKETING ✦ UI/UX DESIGN ✦&nbsp;</span>
+    </div>
+  </div>
+</div>
+
+<!-- TRUSTED BY SECTION -->
+<section id="trusted-by">
+  <div class="container trusted-inner">
+    <div class="trusted-label">TRUSTED BY GROWING BRANDS</div>
+    <div class="trusted-logos">
+      <a href="https://prorealtors.lk" target="_blank" rel="noopener" class="trust-logo"><span>PRO REALTORS<br>SRI LANKA</span></a>
+      <a href="https://vpproperties.lk" target="_blank" rel="noopener" class="trust-logo"><span>VP PROPERTIES<br>PVT LTD</span></a>
+      <a href="https://www.sobhapro.com" target="_blank" rel="noopener" class="trust-logo"><span>SOBHA<br>PRO</span></a>
+      <a href="https://www.prorealtorsacademy.com" target="_blank" rel="noopener" class="trust-logo"><span>PRO REALTORS<br>ACADEMY</span></a>
+    </div>
+  </div>
+</section>
+
+<style>
+  /* ── Marquee Fix: seamless loop ── */
+  .marquee-wrapper {
+    transform: skewY(-1.5deg);
+    margin: -10px 0;
+    position: relative;
+    z-index: 2;
+    overflow: hidden;
+  }
+  .marquee-row {
+    height: 50px;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    white-space: nowrap;
+  }
+  .marquee-track {
+    display: flex;
+    width: max-content;
+    animation: loopLeft 28s linear infinite;
+  }
+  .marquee-track.reverse {
+    animation: loopRight 28s linear infinite;
+  }
+  .marquee-item {
+    font-family: var(--font-bebas);
+    font-size: 18px;
+    letter-spacing: 3px;
+    display: inline-block;
+    flex-shrink: 0;
+  }
+  .marquee-1 { background-color: var(--blue-primary); }
+  .marquee-1 .marquee-item { color: #FFFFFF; }
+  .marquee-2 { background-color: #0D1117; border-top: 1px solid var(--blue-border); border-bottom: 1px solid var(--blue-border); }
+  .marquee-2 .marquee-item { color: var(--blue-glow); }
+  @keyframes loopLeft  { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+  @keyframes loopRight { 0% { transform: translateX(-50%); } 100% { transform: translateX(0); } }
+
+  /* ── Trusted By ── */
+  #trusted-by {
+    padding: 64px 24px;
+    border-bottom: 1px solid var(--blue-border);
+    position: relative;
+    z-index: 1;
+  }
+  .trusted-inner { display: flex; flex-direction: column; align-items: center; gap: 36px; }
+  .trusted-label {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: var(--text-muted);
+    text-align: center;
+  }
+  .trusted-logos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 24px;
+  }
+  .trust-logo {
+    border: 1px solid var(--blue-border);
+    border-radius: 8px;
+    padding: 16px 28px;
+    min-width: 120px;
+    text-align: center;
+    transition: all 0.35s ease;
+    background: rgba(0,95,255,0.03);
+    opacity: 0.55;
+  }
+  .trust-logo:hover {
+    opacity: 1;
+    border-color: var(--blue-glow);
+    box-shadow: 0 0 18px rgba(0,207,255,0.2);
+    transform: translateY(-4px);
+    background: rgba(0,95,255,0.08);
+  }
+  .trust-logo span {
+    font-family: var(--font-syne);
+    font-weight: 700;
+    font-size: 13px;
+    letter-spacing: 1px;
+    color: var(--text-primary);
+    line-height: 1.3;
+  }
+  @media (max-width: 600px) { .trusted-logos { gap: 12px; } .trust-logo { min-width: 90px; padding: 12px 16px; } }
+</style>
+
+
+
+<section id="portfolio" class="container">
+  <div class="section-header text-center">
+    <div class="section-overline">// SECTION // 03 // STATUS: PRODUCTION_SHIPPED</div>
+    <h2 class="section-title">OUR CREATIVE EMPIRE</h2>
+  </div>
+
+  <div class="portfolio-filters">
+    <button class="filter-btn active" data-filter="all">All Projects</button>
+    <button class="filter-btn" data-filter="corporate">Corporate</button>
+    <button class="filter-btn" data-filter="education">Education</button>
+    <button class="filter-btn" data-filter="realestate">Real Estate</button>
+    <button class="filter-btn" data-filter="webapps">Custom Web Apps</button>
+  </div>
+
+  <!-- HUD CYBER GRID -->
+  <div class="portfolio-grid portfolio-3d-grid">
+
+    <!-- Item 1: FEATURED PROJECT (Spans full width on desktop) -->
+    <div class="portfolio-card-hud portfolio-featured-card" data-category="realestate webapps" data-project-id="1">
+      <div class="card-glow"></div>
+      <div class="laser-scanner"></div>
+      
+      <div class="card-tech-bar">
+        <div class="window-dots">
+          <span class="dot red"></span>
+          <span class="dot yellow"></span>
+          <span class="dot green"></span>
+        </div>
+        <div class="tech-title">FEATURED CREATION // SYSTEM STATUS: LIVE</div>
+        <div class="tech-status">
+          <span class="status-pulse"></span>
+          <span>LIVE_PORTAL</span>
+        </div>
+      </div>
+
+      <div class="featured-layout-container">
+        <div class="featured-media-pane">
+          <div class="mockup-frame">
+            <div class="browser-header-mock">
+              <span class="mock-dot"></span>
+              <span class="mock-dot"></span>
+              <span class="mock-dot"></span>
+              <div class="mock-address">prorealtors.lk</div>
+            </div>
+            <div class="browser-body-mock">
+              <img src="images/portfolio_1.jpg?v=6.0" alt="Pro Realtors Sri Lanka" class="card-img" loading="lazy" onerror="this.src='https://image.thum.io/get/width/1280/crop/800/https://prorealtors.lk'">
+            </div>
+          </div>
+        </div>
+
+        <div class="featured-content-pane">
+          <div class="card-meta">
+            <span class="card-category-badge">Real Estate / Custom Web Apps</span>
+            <span class="card-sys-id">SYS_ID // PR_SL_01</span>
+          </div>
+          <h3 class="card-title">Pro Realtors Sri Lanka</h3>
+          <p class="featured-description">Properties for Sale & Rent in Colombo. buy, sell or rent houses, apartments, land & commercial properties in Colombo. Trusted property professionals across all 18 Colombo districts.</p>
+          
+          <!-- Key Metrics Dashboard -->
+          <div class="featured-metrics-dashboard">
+            <div class="metric-widget">
+              <div class="metric-widget-num">+180%</div>
+              <div class="metric-widget-label">Colombo Districts</div>
+            </div>
+            <div class="metric-widget">
+              <div class="metric-widget-num">Colombo 5</div>
+              <div class="metric-widget-label">Fife Rd Office</div>
+            </div>
+            <div class="metric-widget">
+              <div class="metric-widget-num">Hotline</div>
+              <div class="metric-widget-label">0713 405 405</div>
+            </div>
+          </div>
+
+          <!-- Tech Stack -->
+          <div class="card-tech-stack">
+            <span class="tech-tag">Next.js</span>
+            <span class="tech-tag">React</span>
+            <span class="tech-tag">Node.js</span>
+            <span class="tech-tag">PostgreSQL</span>
+            <span class="tech-tag">Custom CSS</span>
+          </div>
+
+          <button class="load-case-study-btn" data-project-id="1">LOAD CASE STUDY //</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Item 2: VP Properties -->
+    <div class="portfolio-card-hud" data-category="realestate webapps" data-project-id="2">
+      <div class="card-glow"></div>
+      <div class="laser-scanner"></div>
+      
+      <div class="card-tech-bar">
+        <div class="window-dots">
+          <span class="dot red"></span>
+          <span class="dot yellow"></span>
+          <span class="dot green"></span>
+        </div>
+        <div class="tech-title">BUILD // SUCCESS</div>
+        <div class="tech-status">
+          <span class="status-pulse"></span>
+          <span>LIVE_PORTAL</span>
+        </div>
+      </div>
+
+      <div class="mockup-frame">
+        <div class="browser-header-mock">
+          <span class="mock-dot"></span>
+          <span class="mock-dot"></span>
+          <span class="mock-dot"></span>
+          <div class="mock-address">vpproperties.lk</div>
+        </div>
+        <div class="browser-body-mock">
+          <img src="images/portfolio_2.jpg?v=6.0" alt="VP Properties" class="card-img" loading="lazy">
+        </div>
+      </div>
+
+      <div class="card-info">
+        <div class="card-meta">
+          <span class="card-category-badge">Real Estate / Custom Web Apps</span>
+          <span class="card-sys-id">SYS_ID // VP_PR_02</span>
+        </div>
+        <h3 class="card-title">VP Properties</h3>
+        <p class="card-story">Your trusted partner for buying, selling, and renting premium properties in Sri Lanka. Expert real estate services and property management.</p>
+        
+        <div class="card-telemetry">
+          <div class="tel-item">
+            <span class="tel-lbl">LOCATION</span>
+            <span class="tel-val">Nugegoda // Nawala Rd</span>
+          </div>
+          <div class="tel-item">
+            <span class="tel-lbl">HOTLINE</span>
+            <span class="tel-val">0773 711 444</span>
+          </div>
+        </div>
+
+        <div class="card-tech-stack">
+          <span class="tech-tag">React</span>
+          <span class="tech-tag">Firebase</span>
+          <span class="tech-tag">GTM</span>
+          <span class="tech-tag">Maps API</span>
+        </div>
+
+        <button class="load-case-study-btn" data-project-id="2">LOAD CASE STUDY //</button>
+      </div>
+    </div>
+
+    <!-- Item 3: SobhaPro -->
+    <div class="portfolio-card-hud" data-category="corporate" data-project-id="3">
+      <div class="card-glow"></div>
+      <div class="laser-scanner"></div>
+      
+      <div class="card-tech-bar">
+        <div class="window-dots">
+          <span class="dot red"></span>
+          <span class="dot yellow"></span>
+          <span class="dot green"></span>
+        </div>
+        <div class="tech-title">BUILD // SUCCESS</div>
+        <div class="tech-status">
+          <span class="status-pulse"></span>
+          <span>LIVE_PORTAL</span>
+        </div>
+      </div>
+
+      <div class="mockup-frame">
+        <div class="browser-header-mock">
+          <span class="mock-dot"></span>
+          <span class="mock-dot"></span>
+          <span class="mock-dot"></span>
+          <div class="mock-address">sobhapro.com</div>
+        </div>
+        <div class="browser-body-mock">
+          <img src="images/portfolio_3.jpg?v=6.0" alt="SobhaPro" class="card-img" loading="lazy">
+        </div>
+      </div>
+
+      <div class="card-info">
+        <div class="card-meta">
+          <span class="card-category-badge">Corporate / Real Estate</span>
+          <span class="card-sys-id">SYS_ID // SOB_AD_03</span>
+        </div>
+        <h3 class="card-title">SobhaPro</h3>
+        <p class="card-story">Professional cross-border property advisory for investors between Sri Lanka and UAE. Expert investment guidance, compliance, and strategic support.</p>
+        
+        <div class="card-telemetry">
+          <div class="tel-item">
+            <span class="tel-lbl">NETWORK</span>
+            <span class="tel-val">SL-UAE // advisory</span>
+          </div>
+          <div class="tel-item">
+            <span class="tel-lbl">GTM_TAG</span>
+            <span class="tel-val">ACTIVE // GTM-P35F</span>
+          </div>
+        </div>
+
+        <div class="card-tech-stack">
+          <span class="tech-tag">HTML5</span>
+          <span class="tech-tag">Vanilla JS</span>
+          <span class="tech-tag">Vanilla CSS</span>
+          <span class="tech-tag">MySQL</span>
+        </div>
+
+        <button class="load-case-study-btn" data-project-id="3">LOAD CASE STUDY //</button>
+      </div>
+    </div>
+
+    <!-- Item 4: Pro Realtors TVEC Training Academy -->
+    <div class="portfolio-card-hud" data-category="education" data-project-id="4">
+      <div class="card-glow"></div>
+      <div class="laser-scanner"></div>
+      
+      <div class="card-tech-bar">
+        <div class="window-dots">
+          <span class="dot red"></span>
+          <span class="dot yellow"></span>
+          <span class="dot green"></span>
+        </div>
+        <div class="tech-title">BUILD // SUCCESS</div>
+        <div class="tech-status">
+          <span class="status-pulse"></span>
+          <span>LIVE_PORTAL</span>
+        </div>
+      </div>
+
+      <div class="mockup-frame">
+        <div class="browser-header-mock">
+          <span class="mock-dot"></span>
+          <span class="mock-dot"></span>
+          <span class="mock-dot"></span>
+          <div class="mock-address">prorealtorsacademy.com</div>
+        </div>
+        <div class="browser-body-mock">
+          <img src="images/portfolio_4.jpg?v=6.0" alt="Pro Realtors Academy" class="card-img" loading="lazy">
+        </div>
+      </div>
+
+      <div class="card-info">
+        <div class="card-meta">
+          <span class="card-category-badge">Education</span>
+          <span class="card-sys-id">SYS_ID // PR_AC_04</span>
+        </div>
+        <h3 class="card-title">Pro Realtors Academy</h3>
+        <p class="card-story">TVEC approved real estate course in Sri Lanka. Government certified training with 800+ graduates. 10-module course completed in 60 days.</p>
+        
+        <div class="card-telemetry">
+          <div class="tel-item">
+            <span class="tel-lbl">GRADUATES</span>
+            <span class="tel-val">800+ // certified</span>
+          </div>
+          <div class="tel-item">
+            <span class="tel-lbl">CURRICULUM</span>
+            <span class="tel-val">10 modules // 60 days</span>
+          </div>
+        </div>
+
+        <div class="card-tech-stack">
+          <span class="tech-tag">Next.js</span>
+          <span class="tech-tag">Express</span>
+          <span class="tech-tag">PostgreSQL</span>
+          <span class="tech-tag">REST API</span>
+        </div>
+
+        <button class="load-case-study-btn" data-project-id="4">LOAD CASE STUDY //</button>
+      </div>
+    </div>
+
+      </div>
+</section>
+
+<style>
+  /* ── Cybernetic Portfolio Layout ── */
+  #portfolio {
+    padding: 140px 24px 100px;
+    position: relative;
+    overflow: hidden;
+    background: radial-gradient(circle at 50% 30%, rgba(0, 102, 255, 0.04) 0%, transparent 60%);
+  }
+
+  .portfolio-filters {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    margin-bottom: 60px;
+    flex-wrap: wrap;
+    position: relative;
+    z-index: 5;
+  }
+
+  .filter-btn {
+    background: rgba(10, 15, 30, 0.6);
+    border: 1px solid rgba(0, 102, 255, 0.15);
+    color: var(--text-muted);
+    font-family: var(--font-mono);
+    font-size: 11.5px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    padding: 10px 26px;
+    border-radius: 40px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    backdrop-filter: blur(10px);
+  }
+
+  .filter-btn:hover, .filter-btn.active {
+    color: #FFF;
+    border-color: var(--blue-glow);
+    background: rgba(0, 102, 255, 0.1);
+    box-shadow: 0 0 15px rgba(0, 207, 255, 0.25), inset 0 0 10px rgba(0, 207, 255, 0.1);
+  }
+
+  /* ── Grid Layout ── */
+  .portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px;
+    position: relative;
+    z-index: 1;
+  }
+
+  /* Featured card spans full width */
+  .portfolio-featured-card {
+    grid-column: 1 / -1;
+    display: flex !important;
+    flex-direction: column;
+  }
+
+  /* ── HUD Card Base ── */
+  .portfolio-card-hud {
+    background: linear-gradient(135deg, rgba(13, 22, 43, 0.55) 0%, rgba(5, 10, 25, 0.75) 100%);
+    border: 1px solid rgba(0, 102, 255, 0.18);
+    border-radius: 16px;
+    padding: 52px 24px 28px;
+    position: relative;
+    overflow: hidden;
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+    transition: border-color 0.4s ease, box-shadow 0.4s ease, transform 0.35s ease;
+    transform-style: preserve-3d;
+    perspective: 1000px;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .portfolio-card-hud:hover {
+    border-color: rgba(0, 207, 255, 0.4);
+    box-shadow: 0 0 0 1px rgba(0, 207, 255, 0.15), 0 30px 60px rgba(0, 95, 255, 0.2);
+  }
+
+  /* ── Card Glow ── */
+  .card-glow {
+    position: absolute;
+    inset: 0;
+    border-radius: 16px;
+    opacity: 0;
+    background: radial-gradient(circle at var(--mx, 50%) var(--my, 50%), rgba(0, 102, 255, 0.15), transparent 60%);
+    transition: opacity 0.4s ease;
+    pointer-events: none;
+    z-index: 0;
+  }
+  .portfolio-card-hud:hover .card-glow { opacity: 1; }
+
+  /* ── Laser scanner animation ── */
+  .laser-scanner {
+    position: absolute;
+    width: 100%;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, rgba(0, 207, 255, 0.5), transparent);
+    top: -10%;
+    left: 0;
+    opacity: 0;
+    z-index: 1;
+    pointer-events: none;
+  }
+  .portfolio-card-hud:hover .laser-scanner {
+    animation: laserSweep 2.5s ease-in-out infinite;
+    opacity: 1;
+  }
+  @keyframes laserSweep {
+    0% { top: -5%; }
+    100% { top: 110%; }
+  }
+
+  /* ── Tech bar at top of card ── */
+  .card-tech-bar {
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 38px;
+    background: rgba(5, 10, 25, 0.7);
+    border-bottom: 1px solid rgba(0, 102, 255, 0.12);
+    border-radius: 16px 16px 0 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 16px;
+    z-index: 3;
+  }
+  .window-dots { display: flex; gap: 6px; }
+  .dot {
+    width: 8px; height: 8px;
+    border-radius: 50%;
+  }
+  .dot.red { background: #FF5F56; }
+  .dot.yellow { background: #FFBD2E; }
+  .dot.green { background: #27C93F; }
+  .tech-title {
+    font-family: var(--font-mono);
+    font-size: 9px;
+    color: var(--text-muted);
+    letter-spacing: 1px;
+    text-transform: uppercase;
+  }
+  .portfolio-card-hud:hover .tech-title { color: var(--blue-glow); }
+  .tech-status {
+    display: flex; align-items: center; gap: 6px;
+    font-family: var(--font-mono);
+    font-size: 9px;
+    color: #27C93F;
+  }
+  .status-pulse {
+    width: 6px; height: 6px;
+    background: #27C93F;
+    border-radius: 50%;
+    box-shadow: 0 0 6px #27C93F;
+    animation: statusPulse 1.5s infinite;
+    display: inline-block;
+  }
+  @keyframes statusPulse {
+    0%, 100% { opacity: 0.7; transform: scale(0.9); }
+    50% { opacity: 1; transform: scale(1.2); }
+  }
+
+  /* ── Browser Mockup Frame ── */
+  .mockup-frame {
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid rgba(0, 102, 255, 0.2);
+    background: #0a0f20;
+    margin-bottom: 20px;
+  }
+  .browser-header-mock {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 12px;
+    background: rgba(5, 10, 25, 0.9);
+    border-bottom: 1px solid rgba(0, 102, 255, 0.1);
+  }
+  .mock-dot {
+    width: 8px; height: 8px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.15);
+    display: inline-block;
+  }
+  .mock-address {
+    font-family: var(--font-mono);
+    font-size: 10px;
+    color: var(--text-muted);
+    margin-left: 8px;
+    flex: 1;
+  }
+  .browser-body-mock {
+    width: 100%;
+    height: 220px;
+    overflow: hidden;
+    background: #000;
+    position: relative;
+  }
+  .card-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top center;
+    display: block;
+    transition: transform 0.5s ease;
+  }
+  .portfolio-card-hud:hover .card-img { transform: scale(1.04); }
+
+  /* ── Featured card specific layout ── */
+  .featured-layout-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: start;
+    position: relative;
+    z-index: 2;
+  }
+  .featured-media-pane .mockup-frame { margin-bottom: 0; }
+  .featured-media-pane .browser-body-mock { height: 280px; }
+
+  .featured-content-pane {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  /* ── Card Info ── */
+  .card-info {
+    position: relative;
+    z-index: 2;
+    margin-top: 4px;
+  }
+  .card-meta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .card-category-badge {
+    font-family: var(--font-mono);
+    font-size: 9.5px;
+    color: var(--blue-glow);
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+  }
+  .card-sys-id {
+    font-family: var(--font-mono);
+    font-size: 9px;
+    color: rgba(107, 127, 163, 0.6);
+  }
+  .card-title {
+    font-family: var(--font-bebas);
+    font-size: 28px;
+    color: #FFF;
+    margin-bottom: 10px;
+    line-height: 1.1;
+    transition: color 0.3s;
+  }
+  .portfolio-card-hud:hover .card-title { color: var(--blue-glow); }
+  .card-story {
+    font-family: var(--font-dm);
+    font-size: 13px;
+    color: var(--text-muted);
+    line-height: 1.6;
+    margin-bottom: 18px;
+  }
+  .featured-description {
+    font-family: var(--font-dm);
+    font-size: 15px;
+    color: var(--text-muted);
+    line-height: 1.7;
+    margin-bottom: 24px;
+  }
+
+  /* ── Metrics Dashboard (Featured) ── */
+  .featured-metrics-dashboard {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin-bottom: 24px;
+  }
+  .metric-widget {
+    background: rgba(0, 102, 255, 0.06);
+    border: 1px solid rgba(0, 102, 255, 0.15);
+    border-radius: 10px;
+    padding: 16px 12px;
+    text-align: center;
+  }
+  .metric-widget-num {
+    font-family: var(--font-bebas);
+    font-size: 28px;
+    color: var(--blue-glow);
+    text-shadow: 0 0 15px rgba(0, 207, 255, 0.4);
+    line-height: 1;
+    margin-bottom: 6px;
+  }
+  .metric-widget-label {
+    font-family: var(--font-mono);
+    font-size: 9px;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+
+  /* ── Telemetry rows (grid cards) ── */
+  .card-telemetry {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 16px;
+    border-top: 1px dashed rgba(0, 102, 255, 0.12);
+    padding-top: 14px;
+  }
+  .tel-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .tel-lbl {
+    font-family: var(--font-mono);
+    font-size: 9px;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+  .tel-val {
+    font-family: var(--font-mono);
+    font-size: 9px;
+    color: var(--blue-glow);
+  }
+
+  /* ── Tech Stack Tags ── */
+  .card-tech-stack {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 20px;
+  }
+  .tech-tag {
+    font-family: var(--font-mono);
+    font-size: 10px;
+    color: var(--blue-glow);
+    background: rgba(0, 207, 255, 0.07);
+    border: 1px solid rgba(0, 207, 255, 0.2);
+    padding: 4px 10px;
+    border-radius: 20px;
+    white-space: nowrap;
+  }
+
+  /* ── CTA Button ── */
+  .load-case-study-btn {
+    width: 100%;
+    display: block;
+    background: transparent;
+    border: 1px solid rgba(0, 102, 255, 0.35);
+    color: var(--blue-glow);
+    font-family: var(--font-mono);
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    padding: 14px 24px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    position: relative;
+    z-index: 3;
+    text-align: center;
+  }
+  .load-case-study-btn:hover {
+    background: var(--blue-primary);
+    border-color: var(--blue-primary);
+    color: #FFF;
+    box-shadow: 0 0 20px rgba(0, 95, 255, 0.4);
+  }
+
+  /* ── Responsive ── */
+  @media (max-width: 992px) {
+    .portfolio-grid { grid-template-columns: 1fr; gap: 24px; }
+    .portfolio-featured-card { grid-column: 1; }
+    .featured-layout-container { grid-template-columns: 1fr; gap: 24px; }
+    .featured-metrics-dashboard { grid-template-columns: repeat(3, 1fr); }
+  }
+
+  @media (max-width: 600px) {
+    #portfolio { padding: 100px 16px 60px; }
+    .filter-btn { font-size: 10px; padding: 8px 16px; }
+    .browser-body-mock { height: 180px; }
+    .featured-media-pane .browser-body-mock { height: 200px; }
+    .featured-metrics-dashboard { grid-template-columns: 1fr 1fr; }
+    .card-title { font-size: 22px; }
+  }
+</style>
+
+<section id="process-section">
+  <div class="process-header container">
+    <div class="section-overline">// HOW WE WORK</div>
+    <h2 class="section-title">OUR PROCESS</h2>
+  </div>
+
+  <div class="process-track-container">
+    <div class="process-track">
+      
+      <!-- STEP 1 -->
+      <div class="process-step">
+        <div class="step-bg">01</div>
+        <i class="fas fa-search step-icon"></i>
+        <div class="step-label">STEP 01</div>
+        <h3 class="step-title">DISCOVER</h3>
+        <p class="step-desc">We dive deep into your business landscape, understanding your audience, competitors, and core objectives.</p>
+        <div class="dotted-line"></div>
+      </div>
+
+      <!-- STEP 2 -->
+      <div class="process-step">
+        <div class="step-bg">02</div>
+        <i class="fas fa-chess-knight step-icon"></i>
+        <div class="step-label">STEP 02</div>
+        <h3 class="step-title">STRATEGIZE</h3>
+        <p class="step-desc">Formulating a precise, targeted action plan tailored to position your brand for maximum market impact.</p>
+        <div class="dotted-line"></div>
+      </div>
+
+      <!-- STEP 3 -->
+      <div class="process-step">
+        <div class="step-bg">03</div>
+        <i class="fas fa-pen-nib step-icon"></i>
+        <div class="step-label">STEP 03</div>
+        <h3 class="step-title">DESIGN</h3>
+        <p class="step-desc">Crafting premium visual concepts, intuitive interfaces, and striking brand assets that turn heads.</p>
+        <div class="dotted-line"></div>
+      </div>
+
+      <!-- STEP 4 -->
+      <div class="process-step">
+        <div class="step-bg">04</div>
+        <i class="fas fa-code step-icon"></i>
+        <div class="step-label">STEP 04</div>
+        <h3 class="step-title">BUILD</h3>
+        <p class="step-desc">Our developers and creators bring the strategy and design to life with pixel-perfect execution.</p>
+        <div class="dotted-line"></div>
+      </div>
+
+      <!-- STEP 5 -->
+      <div class="process-step">
+        <div class="step-bg">05</div>
+        <i class="fas fa-rocket step-icon"></i>
+        <div class="step-label">STEP 05</div>
+        <h3 class="step-title">LAUNCH & GROW</h3>
+        <p class="step-desc">Deploying the project to the world, followed by data-driven marketing to scale your new digital empire.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<style>
+  #process-section {
+    position: relative;
+    background-color: var(--bg-primary);
+    overflow: hidden;
+  }
+
+  .process-header {
+    position: absolute;
+    top: 100px;
+    left: 0;
+    right: 0;
+    z-index: 10;
+  }
+
+  .process-track-container {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+  }
+
+  .process-track {
+    display: flex;
+    width: fit-content;
+    height: 100%;
+    align-items: center;
+    padding-left: 10vw;
+  }
+
+  .process-step {
+    position: relative;
+    padding: 80px 60px;
+    width: 500px;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .step-bg {
+    position: absolute;
+    bottom: 10%;
+    left: 20px;
+    font-family: var(--font-bebas);
+    font-size: 220px;
+    color: #FFFFFF;
+    opacity: 0.04;
+    line-height: 1;
+    pointer-events: none;
+  }
+
+  .step-icon {
+    font-size: 48px;
+    color: var(--blue-primary);
+    margin-bottom: 24px;
+    text-shadow: 0 0 20px rgba(0, 95, 255, 0.4);
+  }
+
+  .step-label {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    color: var(--blue-glow);
+    margin-bottom: 8px;
+    letter-spacing: 2px;
+  }
+
+  .step-title {
+    font-family: var(--font-bebas);
+    font-size: 56px;
+    color: #FFFFFF;
+    margin-bottom: 16px;
+    line-height: 1.1;
+  }
+
+  .step-desc {
+    font-family: var(--font-dm);
+    font-size: 16px;
+    color: var(--text-muted);
+    line-height: 1.6;
+    max-width: 320px;
+  }
+
+  .dotted-line {
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    height: 300px;
+    width: 2px;
+    background-image: linear-gradient(to bottom, var(--blue-border) 50%, transparent 50%);
+    background-size: 2px 16px;
+  }
+
+  @media (max-width: 768px) {
+    /* Mobile fallback: standard vertical stacking */
+    #process-section { height: auto; padding: 100px 0; }
+    .process-header { position: relative; top: 0; margin-bottom: 60px; }
+    .process-track-container { height: auto; }
+    .process-track { flex-direction: column; padding-left: 0; width: 100%; align-items: stretch; }
+    .process-step { width: 100%; height: auto; padding: 40px 24px; border-bottom: 1px dotted var(--blue-border); }
+    .dotted-line { display: none; }
+    .step-bg { bottom: 0; right: 0; left: auto; font-size: 140px; }
+  }
+</style>
+
+<!-- ═══════════════════════════════════════════════════ PRICING SECTION -->
+<section id="pricing">
+  <div class="container">
+
+    <div class="section-header text-center">
+      <div class="section-overline">// INVESTMENT PACKAGES</div>
+      <h2 class="section-title">CHOOSE YOUR PACKAGE</h2>
+      <p class="pricing-subtitle">Transparent pricing. Real deliverables. Built for real estate professionals.</p>
+    </div>
+
+    <div class="pricing-grid">
+
+      <!-- ── SILVER ── -->
+      <div class="pricing-card silver-card">
+        <div class="pricing-hud-bar">
+          <div class="window-dots"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span></div>
+          <div class="tech-title">PKG // SILVER</div>
+          <div class="tech-status"><span class="status-pulse"></span><span>ACTIVE</span></div>
+        </div>
+        <div class="pricing-card-body">
+          <div class="pkg-badge silver-badge">SILVER</div>
+          <div class="pkg-tagline">Essential Digital Presence</div>
+
+          <div class="price-block">
+            <div class="price-original">LKR 175,000</div>
+            <div class="price-discounted">LKR <span class="price-big">150,000</span></div>
+            <div class="price-save">Save LKR 25,000 — Pre-Launch Discount</div>
+          </div>
+
+          <ul class="pkg-features">
+            <li><i class="fas fa-check"></i> Professional Logo Design — 2 Concepts</li>
+            <li><i class="fas fa-check"></i> Custom Email Signature</li>
+            <li><i class="fas fa-check"></i> Business Card Design</li>
+            <li><i class="fas fa-check"></i> Letterhead Design</li>
+            <li><i class="fas fa-check"></i> Professional Real Estate Website</li>
+            <li><i class="fas fa-check"></i> Home, Listings, Services, Blog & About Pages</li>
+            <li><i class="fas fa-check"></i> Mobile-Friendly Design</li>
+            <li><i class="fas fa-check"></i> Email & WhatsApp Integration</li>
+            <li><i class="fas fa-check"></i> Full Backend Access + Tutorial</li>
+            <li class="feature-no"><i class="fas fa-times"></i> Social Media Setup</li>
+            <li class="feature-no"><i class="fas fa-times"></i> Social Media Management</li>
+            <li class="feature-no"><i class="fas fa-times"></i> Lead Generation Campaign</li>
+          </ul>
+
+          <div class="installment-block">
+            <div class="installment-label">// INSTALLMENT PLAN</div>
+            <div class="installment-steps">
+              <div class="inst-step"><div class="inst-num">01</div><div class="inst-amount">LKR 75,000</div><div class="inst-when">To Start</div></div>
+              <div class="inst-divider">→</div>
+              <div class="inst-step"><div class="inst-num">02</div><div class="inst-amount">LKR 37,500</div><div class="inst-when">After Theme</div></div>
+              <div class="inst-divider">→</div>
+              <div class="inst-step"><div class="inst-num">03</div><div class="inst-amount">LKR 37,500</div><div class="inst-when">Before Launch</div></div>
+            </div>
+          </div>
+
+          <a href="#contact" class="pkg-cta silver-cta">GET STARTED →</a>
+        </div>
+      </div>
+
+      <!-- ── GOLD (FEATURED) ── -->
+      <div class="pricing-card gold-card featured-card">
+        <div class="featured-ribbon">MOST POPULAR</div>
+        <div class="pricing-hud-bar">
+          <div class="window-dots"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span></div>
+          <div class="tech-title">PKG // GOLD</div>
+          <div class="tech-status"><span class="status-pulse"></span><span>ACTIVE</span></div>
+        </div>
+        <div class="pricing-card-body">
+          <div class="pkg-badge gold-badge">GOLD</div>
+          <div class="pkg-tagline">Full Digital Brand + Social Media</div>
+
+          <div class="price-block">
+            <div class="price-original">LKR 300,000</div>
+            <div class="price-discounted">LKR <span class="price-big">250,000</span></div>
+            <div class="price-save">Save LKR 50,000 — Pre-Launch Discount</div>
+          </div>
+
+          <ul class="pkg-features">
+            <li><i class="fas fa-check"></i> Everything in Silver Package</li>
+            <li><i class="fas fa-check"></i> Professional Real Estate Website</li>
+            <li><i class="fas fa-check"></i> Home, Listings, Services, Blog & About Pages</li>
+            <li><i class="fas fa-check"></i> Mobile-Friendly Design</li>
+            <li><i class="fas fa-check"></i> Email & WhatsApp Integration</li>
+            <li><i class="fas fa-check"></i> Full Backend Access + Tutorial</li>
+            <li><i class="fas fa-check"></i> Facebook, Instagram, LinkedIn & TikTok Setup</li>
+            <li><i class="fas fa-check"></i> 2 Months Social Media Management</li>
+            <li><i class="fas fa-check"></i> 6 Posts/Month — Design + Captions + Hashtags</li>
+            <li><i class="fas fa-check"></i> Brand Theme Development</li>
+            <li><i class="fas fa-check"></i> Engagement Monitoring & Post Scheduling</li>
+            <li class="feature-no"><i class="fas fa-times"></i> Lead Generation Campaign</li>
+          </ul>
+
+          <div class="installment-block">
+            <div class="installment-label">// INSTALLMENT PLAN</div>
+            <div class="installment-steps">
+              <div class="inst-step"><div class="inst-num">01</div><div class="inst-amount">LKR 100,000</div><div class="inst-when">To Start</div></div>
+              <div class="inst-divider">→</div>
+              <div class="inst-step"><div class="inst-num">02</div><div class="inst-amount">LKR 75,000</div><div class="inst-when">After Theme</div></div>
+              <div class="inst-divider">→</div>
+              <div class="inst-step"><div class="inst-num">03</div><div class="inst-amount">LKR 75,000</div><div class="inst-when">Before Launch</div></div>
+            </div>
+          </div>
+
+          <a href="#contact" class="pkg-cta gold-cta">GET STARTED →</a>
+        </div>
+      </div>
+
+      <!-- ── PLATINUM ── -->
+      <div class="pricing-card platinum-card">
+        <div class="pricing-hud-bar">
+          <div class="window-dots"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span></div>
+          <div class="tech-title">PKG // PLATINUM</div>
+          <div class="tech-status"><span class="status-pulse"></span><span>ACTIVE</span></div>
+        </div>
+        <div class="pricing-card-body">
+          <div class="pkg-badge platinum-badge">PLATINUM</div>
+          <div class="pkg-tagline">Full Digital Empire + Lead Generation</div>
+
+          <div class="price-block">
+            <div class="price-original">LKR 650,000</div>
+            <div class="price-discounted">LKR <span class="price-big">550,000</span></div>
+            <div class="price-save">Save LKR 100,000 — Student Discount</div>
+          </div>
+
+          <ul class="pkg-features">
+            <li><i class="fas fa-check"></i> Everything in Gold Package</li>
+            <li><i class="fas fa-check"></i> Professional Real Estate Website</li>
+            <li><i class="fas fa-check"></i> Academy Inventory — 500+ Properties</li>
+            <li><i class="fas fa-check"></i> Custom Logo Creation</li>
+            <li><i class="fas fa-check"></i> Lead Management Dashboard</li>
+            <li><i class="fas fa-check"></i> Facebook, Instagram, LinkedIn & TikTok Setup</li>
+            <li><i class="fas fa-check"></i> 6 Months Social Media Management</li>
+            <li><i class="fas fa-check"></i> 6 Posts/Month — Content + Captions + Hashtags</li>
+            <li><i class="fas fa-check"></i> Advanced Training Sessions</li>
+            <li><i class="fas fa-check"></i> <strong>LKR 120,000 Lead Generation Campaign</strong></li>
+            <li><i class="fas fa-check"></i> Property Inquiry Campaigns on Social Media</li>
+            <li><i class="fas fa-check"></i> Premium Marketing Support</li>
+          </ul>
+
+          <div class="installment-block">
+            <div class="installment-label">// INSTALLMENT PLAN</div>
+            <div class="installment-steps">
+              <div class="inst-step"><div class="inst-num">01</div><div class="inst-amount">LKR 300,000</div><div class="inst-when">To Start</div></div>
+              <div class="inst-divider">→</div>
+              <div class="inst-step"><div class="inst-num">02</div><div class="inst-amount">LKR 125,000</div><div class="inst-when">Before Writing</div></div>
+              <div class="inst-divider">→</div>
+              <div class="inst-step"><div class="inst-num">03</div><div class="inst-amount">LKR 125,000</div><div class="inst-when">Before Launch</div></div>
+            </div>
+          </div>
+
+          <a href="#contact" class="pkg-cta platinum-cta">GET STARTED →</a>
+        </div>
+      </div>
+
+    </div><!-- /pricing-grid -->
+
+    <!-- Comparison note -->
+    <div class="pricing-note">
+      <i class="fas fa-shield-alt"></i>
+      All packages include installment plans &nbsp;·&nbsp; Work begins after initial payment &nbsp;·&nbsp; Website goes live only after all dues are cleared
+    </div>
+
+  </div>
+</section>
+
+<style>
+  /* ════════════════════════════════ PRICING SECTION */
+  #pricing {
+    padding: 120px 0;
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(180deg, var(--bg-primary) 0%, rgba(0,15,35,1) 100%);
+  }
+
+  #pricing::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 50%;
+    transform: translateX(-50%);
+    width: 800px; height: 600px;
+    background: radial-gradient(ellipse, rgba(0,95,255,0.07) 0%, transparent 70%);
+    pointer-events: none;
+  }
+
+  .pricing-subtitle {
+    font-family: var(--font-dm);
+    font-size: 16px;
+    color: var(--text-muted);
+    margin-top: 12px;
+    margin-bottom: 60px;
+  }
+
+  /* Grid */
+  .pricing-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+  }
+
+  /* Card base */
+  .pricing-card {
+    border-radius: 16px;
+    border: 1px solid rgba(0,102,255,0.2);
+    background: linear-gradient(160deg, rgba(8,16,38,0.95) 0%, rgba(5,10,25,0.98) 100%);
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+  }
+  .pricing-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 24px 60px rgba(0,60,180,0.22);
+  }
+
+  /* Featured card lifts higher */
+  .featured-card {
+    border-color: rgba(255,180,0,0.4);
+    box-shadow: 0 0 40px rgba(255,180,0,0.1);
+    transform: scale(1.02);
+  }
+  .featured-card:hover {
+    transform: scale(1.02) translateY(-6px);
+    box-shadow: 0 30px 70px rgba(255,180,0,0.18);
+  }
+
+  .featured-ribbon {
+    position: absolute;
+    top: 48px; right: -30px;
+    background: linear-gradient(135deg, #FFB800, #FF8C00);
+    color: #000;
+    font-family: var(--font-mono);
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    padding: 5px 40px;
+    transform: rotate(45deg);
+    z-index: 10;
+  }
+
+  /* HUD bar (reuses existing .card-tech-bar styles) */
+  .pricing-hud-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 16px;
+    border-bottom: 1px solid rgba(0,102,255,0.1);
+    background: rgba(5,12,30,0.7);
+  }
+
+  .pricing-card-body {
+    padding: 28px 28px 32px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+  }
+
+  /* Badges */
+  .pkg-badge {
+    display: inline-block;
+    font-family: var(--font-bebas);
+    font-size: 28px;
+    letter-spacing: 4px;
+    margin-bottom: 4px;
+  }
+  .silver-badge { color: #B0BEC5; text-shadow: 0 0 12px rgba(176,190,197,0.4); }
+  .gold-badge   { color: #FFB800; text-shadow: 0 0 16px rgba(255,184,0,0.5); }
+  .platinum-badge { 
+    background: linear-gradient(135deg, #e5e4e2, #b8b8b8, #ffffff, #b8b8b8);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: none;
+  }
+
+  .pkg-tagline {
+    font-family: var(--font-mono);
+    font-size: 10px;
+    color: var(--text-muted);
+    letter-spacing: 1px;
+    margin-bottom: 24px;
+  }
+
+  /* Price */
+  .price-block { margin-bottom: 28px; }
+  .price-original {
+    font-family: var(--font-dm);
+    font-size: 14px;
+    color: var(--text-muted);
+    text-decoration: line-through;
+    margin-bottom: 4px;
+  }
+  .price-discounted {
+    font-family: var(--font-bebas);
+    font-size: 20px;
+    color: #fff;
+    line-height: 1;
+  }
+  .price-big {
+    font-size: 44px;
+    color: var(--blue-glow);
+    text-shadow: 0 0 20px rgba(0,207,255,0.4);
+  }
+  .gold-card .price-big   { color: #FFB800; text-shadow: 0 0 20px rgba(255,184,0,0.4); }
+  .platinum-card .price-big { color: #e5e4e2; text-shadow: 0 0 20px rgba(229,228,226,0.3); }
+  .price-save {
+    font-family: var(--font-mono);
+    font-size: 10px;
+    color: #27C93F;
+    margin-top: 6px;
+    letter-spacing: 0.5px;
+  }
+
+  /* Features */
+  .pkg-features {
+    list-style: none;
+    margin-bottom: 28px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .pkg-features li {
+    font-family: var(--font-dm);
+    font-size: 13.5px;
+    color: var(--text-primary);
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    line-height: 1.4;
+  }
+  .pkg-features li i { margin-top: 2px; flex-shrink: 0; }
+  .pkg-features li .fa-check { color: #27C93F; }
+  .pkg-features li.feature-no { opacity: 0.35; }
+  .pkg-features li.feature-no .fa-times { color: #ff4444; }
+  .gold-card .pkg-features li .fa-check { color: #FFB800; }
+  .platinum-card .pkg-features li .fa-check { color: #b8b8b8; }
+
+  /* Installments */
+  .installment-block {
+    background: rgba(0,95,255,0.05);
+    border: 1px solid rgba(0,102,255,0.12);
+    border-radius: 10px;
+    padding: 16px;
+    margin-bottom: 24px;
+    margin-top: auto;
+  }
+  .gold-card .installment-block   { border-color: rgba(255,184,0,0.15); background: rgba(255,184,0,0.03); }
+  .platinum-card .installment-block { border-color: rgba(200,200,200,0.12); background: rgba(200,200,200,0.03); }
+
+  .installment-label {
+    font-family: var(--font-mono);
+    font-size: 9px;
+    color: var(--blue-glow);
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+  }
+  .gold-card .installment-label { color: #FFB800; }
+  .platinum-card .installment-label { color: #b8b8b8; }
+
+  .installment-steps {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 4px;
+  }
+  .inst-step { text-align: center; flex: 1; }
+  .inst-num {
+    font-family: var(--font-mono);
+    font-size: 8px;
+    color: var(--text-muted);
+    margin-bottom: 4px;
+  }
+  .inst-amount {
+    font-family: var(--font-bebas);
+    font-size: 15px;
+    color: #fff;
+    line-height: 1.2;
+  }
+  .inst-when {
+    font-family: var(--font-mono);
+    font-size: 8px;
+    color: var(--text-muted);
+    margin-top: 3px;
+  }
+  .inst-divider {
+    color: var(--text-muted);
+    font-size: 12px;
+    flex-shrink: 0;
+  }
+
+  /* CTAs */
+  .pkg-cta {
+    display: block;
+    text-align: center;
+    padding: 14px;
+    border-radius: 8px;
+    font-family: var(--font-mono);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+  }
+  .silver-cta {
+    background: transparent;
+    border: 1px solid rgba(176,190,197,0.4);
+    color: #B0BEC5;
+  }
+  .silver-cta:hover {
+    background: rgba(176,190,197,0.1);
+    border-color: #B0BEC5;
+    color: #fff;
+    box-shadow: 0 0 20px rgba(176,190,197,0.15);
+  }
+  .gold-cta {
+    background: linear-gradient(135deg, #FFB800, #FF8C00);
+    border: none;
+    color: #000;
+    font-weight: 800;
+  }
+  .gold-cta:hover {
+    box-shadow: 0 0 30px rgba(255,184,0,0.45);
+    transform: translateY(-2px);
+  }
+  .platinum-cta {
+    background: transparent;
+    border: 1px solid rgba(200,200,200,0.35);
+    color: #e5e4e2;
+  }
+  .platinum-cta:hover {
+    background: rgba(200,200,200,0.08);
+    border-color: #e5e4e2;
+    box-shadow: 0 0 20px rgba(200,200,200,0.15);
+  }
+
+  /* Bottom note */
+  .pricing-note {
+    text-align: center;
+    margin-top: 48px;
+    font-family: var(--font-mono);
+    font-size: 11px;
+    color: var(--text-muted);
+    letter-spacing: 0.5px;
+  }
+  .pricing-note i {
+    color: #27C93F;
+    margin-right: 8px;
+  }
+
+  /* Responsive */
+  @media (max-width: 1024px) {
+    .pricing-grid { grid-template-columns: 1fr 1fr; gap: 20px; }
+    .platinum-card { grid-column: 1 / -1; max-width: 560px; margin: 0 auto; }
+    .featured-card { transform: none; }
+    .featured-card:hover { transform: translateY(-6px); }
+  }
+
+  @media (max-width: 640px) {
+    .pricing-grid { grid-template-columns: 1fr; }
+    .platinum-card { max-width: 100%; }
+    .pricing-card-body { padding: 20px; }
+    .installment-steps { flex-direction: column; gap: 8px; }
+    .inst-divider { transform: rotate(90deg); }
+  }
+</style>
+
+<section id="services" class="container">
+  <div class="services-nebula-1"></div>
+  <div class="services-nebula-2"></div>
+  
+  <div class="section-header text-center">
+    <div class="section-overline">// WHAT WE DO</div>
+    <h2 class="section-title">OUR SERVICES</h2>
+    <div class="header-underline"></div>
+  </div>
+
+  <div class="services-grid">
+    <!-- Card 1 -->
+    <div class="service-card" data-tilt>
+      <div class="card-shine"></div>
+      
+      <div class="card-tech-bar">
+        <div class="window-dots">
+          <span class="dot red"></span>
+          <span class="dot yellow"></span>
+          <span class="dot green"></span>
+        </div>
+        <div class="tech-title">SYS // WEB_CREATION</div>
+        <div class="tech-status">
+          <span class="status-pulse"></span>
+          <span>ONLINE</span>
+        </div>
+      </div>
+
+      <div class="card-bg-number">01</div>
+      <div class="icon-container">
+        <i class="fas fa-globe card-icon"></i>
+      </div>
+      <h3 class="card-title">Website Creation</h3>
+      <p class="card-desc">High-performance, modern websites designed to convert visitors into loyal customers.</p>
+      
+      <div class="tech-specs">
+        <span>[ ENG: NEXT.JS / THREEJS ]</span>
+        <span>[ SPEED: 98+ ]</span>
+      </div>
+      <div class="card-arrow"><i class="fas fa-terminal"></i></div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="service-card" data-tilt>
+      <div class="card-shine"></div>
+      
+      <div class="card-tech-bar">
+        <div class="window-dots">
+          <span class="dot red"></span>
+          <span class="dot yellow"></span>
+          <span class="dot green"></span>
+        </div>
+        <div class="tech-title">SYS // SOCIAL_MED</div>
+        <div class="tech-status">
+          <span class="status-pulse"></span>
+          <span>ONLINE</span>
+        </div>
+      </div>
+
+      <div class="card-bg-number">02</div>
+      <div class="icon-container">
+        <i class="fas fa-mobile-alt card-icon"></i>
+      </div>
+      <h3 class="card-title">Social Media Management</h3>
+      <p class="card-desc">Strategic content and community management to grow your audience and engagement.</p>
+      
+      <div class="tech-specs">
+        <span>[ CHANNELS: FB / IG / LI / TT ]</span>
+        <span>[ FREQ: 06_POSTS/MO ]</span>
+      </div>
+      <div class="card-arrow"><i class="fas fa-terminal"></i></div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="service-card" data-tilt>
+      <div class="card-shine"></div>
+      
+      <div class="card-tech-bar">
+        <div class="window-dots">
+          <span class="dot red"></span>
+          <span class="dot yellow"></span>
+          <span class="dot green"></span>
+        </div>
+        <div class="tech-title">SYS // LOGO_DESIGN</div>
+        <div class="tech-status">
+          <span class="status-pulse"></span>
+          <span>ONLINE</span>
+        </div>
+      </div>
+
+      <div class="card-bg-number">03</div>
+      <div class="icon-container">
+        <i class="fas fa-paint-brush card-icon"></i>
+      </div>
+      <h3 class="card-title">Logo Design</h3>
+      <p class="card-desc">Memorable and impactful logos that capture the true essence of your brand.</p>
+      
+      <div class="tech-specs">
+        <span>[ STYLE: VECTOR_RAW ]</span>
+        <span>[ FORMAT: SVG / EPS ]</span>
+      </div>
+      <div class="card-arrow"><i class="fas fa-terminal"></i></div>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="service-card" data-tilt>
+      <div class="card-shine"></div>
+      
+      <div class="card-tech-bar">
+        <div class="window-dots">
+          <span class="dot red"></span>
+          <span class="dot yellow"></span>
+          <span class="dot green"></span>
+        </div>
+        <div class="tech-title">SYS // ESSENTIALS</div>
+        <div class="tech-status">
+          <span class="status-pulse"></span>
+          <span>ONLINE</span>
+        </div>
+      </div>
+
+      <div class="card-bg-number">04</div>
+      <div class="icon-container">
+        <i class="fas fa-id-card card-icon"></i>
+      </div>
+      <h3 class="card-title">Business Essentials</h3>
+      <p class="card-desc">Professional business cards and letterheads to make a lasting first impression.</p>
+      
+      <div class="tech-specs">
+        <span>[ RESOL: 300_DPI ]</span>
+        <span>[ TYPE: PRINT_READY ]</span>
+      </div>
+      <div class="card-arrow"><i class="fas fa-terminal"></i></div>
+    </div>
+
+    <!-- Card 5 -->
+    <div class="service-card" data-tilt>
+      <div class="card-shine"></div>
+      
+      <div class="card-tech-bar">
+        <div class="window-dots">
+          <span class="dot red"></span>
+          <span class="dot yellow"></span>
+          <span class="dot green"></span>
+        </div>
+        <div class="tech-title">SYS // BRAND_ID</div>
+        <div class="tech-status">
+          <span class="status-pulse"></span>
+          <span>ONLINE</span>
+        </div>
+      </div>
+
+      <div class="card-bg-number">05</div>
+      <div class="icon-container">
+        <i class="fas fa-layer-group card-icon"></i>
+      </div>
+      <h3 class="card-title">Full Brand Identity</h3>
+      <p class="card-desc">A cohesive visual identity system across all touchpoints for maximum resonance.</p>
+      
+      <div class="tech-specs">
+        <span>[ DELIV: STYLE_GUIDE ]</span>
+        <span>[ FORMAT: FULL_KIT ]</span>
+      </div>
+      <div class="card-arrow"><i class="fas fa-terminal"></i></div>
+    </div>
+
+    <!-- Card 6 -->
+    <div class="service-card" data-tilt>
+      <div class="card-shine"></div>
+      
+      <div class="card-tech-bar">
+        <div class="window-dots">
+          <span class="dot red"></span>
+          <span class="dot yellow"></span>
+          <span class="dot green"></span>
+        </div>
+        <div class="tech-title">SYS // MARKETING</div>
+        <div class="tech-status">
+          <span class="status-pulse"></span>
+          <span>ONLINE</span>
+        </div>
+      </div>
+
+      <div class="card-bg-number">06</div>
+      <div class="icon-container">
+        <i class="fas fa-chart-line card-icon"></i>
+      </div>
+      <h3 class="card-title">Digital Marketing</h3>
+      <p class="card-desc">Data-driven marketing campaigns engineered for exponential business growth.</p>
+      
+      <div class="tech-specs">
+        <span>[ ENGINE: PAID_ADSET ]</span>
+        <span>[ TARGET: LEAD_GEN ]</span>
+      </div>
+      <div class="card-arrow"><i class="fas fa-terminal"></i></div>
+    </div>
+  </div>
+</section>
+
+<style>
+  /* ── services nebulas ── */
+  .services-nebula-1 {
+    position: absolute;
+    top: -100px;
+    left: -100px;
+    width: 500px;
+    height: 500px;
+    background: radial-gradient(circle, rgba(0, 102, 255, 0.08) 0%, transparent 70%);
+    border-radius: 50%;
+    filter: blur(60px);
+    pointer-events: none;
+    z-index: 0;
+  }
+  .services-nebula-2 {
+    position: absolute;
+    bottom: -100px;
+    right: -100px;
+    width: 500px;
+    height: 500px;
+    background: radial-gradient(circle, rgba(0, 207, 255, 0.06) 0%, transparent 70%);
+    border-radius: 50%;
+    filter: blur(60px);
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  #services {
+    padding: 120px 24px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .text-center {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .header-underline {
+    width: 0px;
+    height: 3px;
+    background: var(--blue-glow);
+    margin: 0 auto 60px auto;
+    transition: width 1s ease;
+  }
+
+  #services.in-view .header-underline {
+    width: 60px;
+  }
+
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    position: relative;
+    z-index: 1;
+  }
+
+  /* ── Terminal Card Layout ── */
+  .service-card {
+    background: linear-gradient(135deg, rgba(13, 22, 43, 0.6) 0%, rgba(5, 10, 25, 0.8) 100%);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid rgba(0, 102, 255, 0.15);
+    padding: 60px 32px 40px; /* Padded top for tech bar */
+    border-radius: 16px;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    opacity: 0; /* Animated by GSAP */
+    transform: translateY(60px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+    transform-style: preserve-3d;
+    perspective: 1000px;
+  }
+
+  /* Corner crosshairs on hover */
+  .service-card::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: 16px;
+    padding: 1px;
+    background: linear-gradient(135deg, var(--blue-primary), transparent, transparent, var(--blue-primary));
+    -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+    opacity: 0.3;
+    transition: all 0.3s ease;
+    z-index: 2;
+  }
+  .service-card:hover::before {
+    background: linear-gradient(135deg, var(--blue-glow), transparent, transparent, var(--blue-glow));
+    opacity: 1;
+  }
+
+  /* Scanning Radar Sweep */
+  .service-card::after {
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 4px;
+    background: linear-gradient(90deg, transparent, rgba(0, 102, 255, 0.4), transparent);
+    left: 0;
+    top: -10%;
+    opacity: 0;
+    z-index: 1;
+    pointer-events: none;
+  }
+  .service-card:hover::after {
+    animation: radar-sweep 2.5s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+    opacity: 0.7;
+  }
+  @keyframes radar-sweep {
+    0% { top: -10%; }
+    100% { top: 110%; }
+  }
+
+  /* Interactive Gloss/Shine */
+  .card-shine {
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at var(--shine-x, 50%) var(--shine-y, 50%), rgba(255, 255, 255, 0.05) 0%, transparent 60%);
+    pointer-events: none;
+    z-index: 3;
+    transition: background 0.15s ease;
+  }
+
+  /* ── Tech Top Bar ── */
+  .card-tech-bar {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 36px;
+    border-bottom: 1px solid rgba(0, 102, 255, 0.1);
+    background: rgba(5, 12, 30, 0.6);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 16px;
+    z-index: 3;
+  }
+  .window-dots {
+    display: flex;
+    gap: 5px;
+  }
+  .window-dots .dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+  }
+  .window-dots .dot.red { background-color: #FF5F56; }
+  .window-dots .dot.yellow { background-color: #FFBD2E; }
+  .window-dots .dot.green { background-color: #27C93F; }
+  
+  .tech-title {
+    font-family: var(--font-mono);
+    font-size: 8.5px;
+    letter-spacing: 1px;
+    color: var(--text-muted);
+  }
+  .service-card:hover .tech-title {
+    color: var(--blue-glow);
+  }
+
+  .tech-status {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-family: var(--font-mono);
+    font-size: 8.5px;
+    color: var(--text-muted);
+  }
+  .service-card:hover .tech-status {
+    color: #FFF;
+  }
+  .status-pulse {
+    display: inline-block;
+    width: 5px;
+    height: 5px;
+    background-color: #27C93F;
+    border-radius: 50%;
+    box-shadow: 0 0 6px #27C93F;
+    animation: pulse 1.5s infinite;
+  }
+  @keyframes pulse {
+    0% { transform: scale(0.9); opacity: 0.6; }
+    50% { transform: scale(1.1); opacity: 1; box-shadow: 0 0 8px #27C93F; }
+    100% { transform: scale(0.9); opacity: 0.6; }
+  }
+
+  /* Icon Container */
+  .icon-container {
+    width: 54px;
+    height: 54px;
+    border-radius: 12px;
+    background: rgba(0, 102, 255, 0.05);
+    border: 1px solid rgba(0, 102, 255, 0.15);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+    transition: all 0.4s ease;
+    position: relative;
+    z-index: 2;
+    transform: translateZ(25px); /* 3D layer */
+  }
+  .service-card:hover .icon-container {
+    background: var(--blue-primary);
+    border-color: var(--blue-glow);
+    box-shadow: 0 0 20px rgba(0, 102, 255, 0.4);
+  }
+
+  .card-icon {
+    font-size: 22px;
+    color: var(--blue-primary);
+    transition: all 0.4s ease;
+  }
+  .service-card:hover .card-icon {
+    color: #FFFFFF !important;
+  }
+
+  .card-title {
+    font-family: var(--font-syne);
+    font-size: 18px;
+    font-weight: 700;
+    color: #FFFFFF;
+    margin-bottom: 10px;
+    position: relative;
+    z-index: 2;
+    transition: color 0.3s ease;
+    transform: translateZ(30px); /* 3D layer */
+  }
+  .service-card:hover .card-title {
+    color: var(--blue-glow);
+  }
+
+  .card-desc {
+    font-family: var(--font-dm);
+    font-size: 13.5px;
+    color: var(--text-muted);
+    line-height: 1.5;
+    position: relative;
+    z-index: 2;
+    transform: translateZ(20px); /* 3D layer */
+  }
+
+  /* Tech specs / metadata tags */
+  .tech-specs {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+    border-top: 1px dashed rgba(255, 255, 255, 0.08);
+    padding-top: 16px;
+    font-family: var(--font-mono);
+    font-size: 9px;
+    color: var(--text-muted);
+    letter-spacing: 0.5px;
+    z-index: 2;
+    position: relative;
+    transform: translateZ(15px); /* 3D layer */
+  }
+  .service-card:hover .tech-specs {
+    color: var(--blue-glow);
+  }
+
+  .card-bg-number {
+    position: absolute;
+    bottom: -15px;
+    right: 16px;
+    font-family: var(--font-bebas);
+    font-size: 110px;
+    font-weight: 900;
+    line-height: 1;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.01) 0%, rgba(255, 255, 255, 0) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    z-index: 0;
+    transition: all 0.4s ease;
+  }
+  .service-card:hover .card-bg-number {
+    background: linear-gradient(180deg, rgba(0, 102, 255, 0.04) 0%, rgba(0, 102, 255, 0) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    transform: scale(1.05);
+  }
+
+  .card-arrow {
+    position: absolute;
+    bottom: 38px;
+    right: 32px;
+    color: var(--text-muted);
+    font-size: 13px;
+    opacity: 0.3;
+    transition: all 0.3s ease;
+    z-index: 2;
+    transform: translateZ(25px);
+  }
+  .service-card:hover .card-arrow {
+    color: var(--blue-glow);
+    opacity: 1;
+    transform: translateZ(25px) scale(1.1);
+  }
+
+  .service-card:hover {
+    border-color: rgba(0, 102, 255, 0.4);
+    box-shadow: 0 20px 50px rgba(0, 95, 255, 0.18);
+  }
+
+  @media (max-width: 992px) {
+    .services-grid { grid-template-columns: repeat(2, 1fr); gap: 24px; }
+  }
+
+  @media (max-width: 600px) {
+    .services-nebula-1, .services-nebula-2 {
+      display: none;
+    }
+    .services-grid { 
+      grid-template-columns: repeat(2, 1fr); 
+      gap: 12px; 
+    }
+    .service-card {
+      padding: 50px 16px 20px;
+      border-radius: 12px;
+    }
+    .card-tech-bar {
+      height: 30px;
+      padding: 0 12px;
+    }
+    .icon-container {
+      width: 44px;
+      height: 44px;
+      margin-bottom: 12px;
+      border-radius: 8px;
+    }
+    .card-icon {
+      font-size: 18px;
+    }
+    .card-title {
+      font-size: 14.5px;
+      margin-bottom: 6px;
+      line-height: 1.3;
+    }
+    .card-desc {
+      font-size: 11.5px;
+      line-height: 1.4;
+    }
+    .tech-specs {
+      font-size: 8px;
+      margin-top: 14px;
+      padding-top: 10px;
+    }
+    .card-bg-number {
+      font-size: 60px;
+      bottom: -10px;
+      right: 8px;
+    }
+    .card-arrow {
+      display: none !important;
+    }
+  }
+  
+  @media (max-width: 350px) {
+    .services-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
+
+
+
+<section id="testimonials" class="container">
+  <div class="section-header text-center">
+    <div class="section-overline">// FEEDBACK</div>
+    <h2 class="section-title">WHAT CLIENTS SAY</h2>
+  </div>
+
+  <div class="testimonial-carousel-wrapper">
+    <div class="radial-glow-bg"></div>
+    
+    <div class="testimonial-cards">
+      <!-- Card 1 -->
+      <div class="testimonial-card active">
+        <div class="quote-mark">"</div>
+        <div class="stars">
+          <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+        </div>
+        <p class="quote-text">Honestly, the team just got it. They rebuilt our website and within weeks we were getting proper inquiries from Google. Super responsive, no drama, and the site looks class. Highly recommend.</p>
+        <div class="client-info">
+          <div class="client-avatar">NP</div>
+          <div class="client-details">
+            <div class="client-name">Nimal Perera</div>
+            <div class="client-role">Director, Perera Real Estate — Colombo</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="testimonial-card">
+        <div class="quote-mark">"</div>
+        <div class="stars">
+          <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+        </div>
+        <p class="quote-text">Our branding was all over the place before these guys came in. Now we've got a clean logo, a proper colour palette and our Instagram actually looks like it belongs to one company. Worth every rupee.</p>
+        <div class="client-info">
+          <div class="client-avatar">DF</div>
+          <div class="client-details">
+            <div class="client-name">Dilani Fernando</div>
+            <div class="client-role">Founder, Hill Country Homes — Kandy</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="testimonial-card">
+        <div class="quote-mark">"</div>
+        <div class="stars">
+          <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+        </div>
+        <p class="quote-text">They handle all our social media now and the difference is night and day. Engagement is up, the feed looks sharp, and they actually understand the Sri Lankan market instead of copying some foreign template.</p>
+        <div class="client-info">
+          <div class="client-avatar">RS</div>
+          <div class="client-details">
+            <div class="client-name">Roshan Silva</div>
+            <div class="client-role">Managing Partner, Silva Properties — Galle</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="carousel-dots">
+      <div class="dot active" data-index="0"></div>
+      <div class="dot" data-index="1"></div>
+      <div class="dot" data-index="2"></div>
+    </div>
+  </div>
+</section>
+
+<style>
+  #testimonials {
+    padding: 120px 24px;
+  }
+
+  .testimonial-carousel-wrapper {
+    position: relative;
+    max-width: 800px;
+    margin: 0 auto;
+  }
+
+  .radial-glow-bg {
+    position: absolute;
+    top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+    width: 100%; height: 100%;
+    background: radial-gradient(circle, rgba(0, 95, 255, 0.15) 0%, transparent 70%);
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  .testimonial-cards {
+    position: relative;
+    height: 400px; /* fixed height for absolute positioned cards */
+    z-index: 1;
+  }
+
+  .testimonial-card {
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    background: rgba(13, 17, 23, 0.85);
+    backdrop-filter: blur(20px);
+    border: 1px solid var(--blue-border);
+    border-radius: 16px;
+    padding: 48px;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(20px) scale(0.95);
+    transition: all 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+    overflow: hidden;
+  }
+
+  .testimonial-card.active {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0) scale(1);
+    z-index: 2;
+  }
+
+  .quote-mark {
+    position: absolute;
+    top: -20px;
+    left: 20px;
+    font-family: var(--font-bebas);
+    font-size: 160px;
+    color: var(--blue-primary);
+    opacity: 0.2;
+    line-height: 1;
+    pointer-events: none;
+  }
+
+  .stars {
+    color: #FFD700;
+    margin-bottom: 24px;
+    position: relative;
+    z-index: 1;
+  }
+
+  .quote-text {
+    font-family: var(--font-dm);
+    font-style: italic;
+    font-size: 20px;
+    line-height: 1.7;
+    color: var(--text-primary);
+    margin-bottom: 40px;
+    position: relative;
+    z-index: 1;
+  }
+
+  .client-info {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    position: relative;
+    z-index: 1;
+  }
+
+  .client-avatar {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--blue-primary), var(--blue-accent));
+    border: 2px solid var(--blue-primary);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: var(--font-syne);
+    font-weight: 700;
+    color: #FFF;
+    font-size: 16px;
+  }
+
+  .client-name {
+    font-family: var(--font-syne);
+    font-weight: 700;
+    font-size: 16px;
+    color: #FFF;
+  }
+
+  .client-role {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    color: var(--text-muted);
+    margin-top: 4px;
+  }
+
+  .carousel-dots {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 30px;
+    position: relative;
+    z-index: 2;
+  }
+
+  .dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: var(--blue-border);
+    cursor: pointer;
+    transition: all 0.3s;
+  }
+
+  .dot.active {
+    background: var(--blue-glow);
+    transform: scale(1.3);
+    box-shadow: 0 0 10px var(--blue-glow);
+  }
+
+  @media (max-width: 600px) {
+    .testimonial-cards { height: 480px; }
+    .testimonial-card { padding: 32px 24px; }
+    .quote-text { font-size: 16px; }
+  }
+</style>
+
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    const cards = document.querySelectorAll('.testimonial-card');
+    const dots = document.querySelectorAll('.carousel-dots .dot');
+    let currentIndex = 0;
+    let interval;
+
+    const showCard = (index) => {
+      cards.forEach(c => c.classList.remove('active'));
+      dots.forEach(d => d.classList.remove('active'));
+      
+      cards[index].classList.add('active');
+      dots[index].classList.add('active');
+      currentIndex = index;
+    };
+
+    const nextCard = () => {
+      let nextIndex = (currentIndex + 1) % cards.length;
+      showCard(nextIndex);
+    };
+
+    const startCarousel = () => {
+      interval = setInterval(nextCard, 4000);
+    };
+
+    const stopCarousel = () => {
+      clearInterval(interval);
+    };
+
+    dots.forEach((dot, index) => {
+      dot.addEventListener('click', () => {
+        stopCarousel();
+        showCard(index);
+        startCarousel();
+      });
+    });
+
+    startCarousel();
+  });
+</script>
+
+
+
+<section id="cta">
+  <div class="mesh-bg"></div>
+  <div class="particles">
+    <div class="particle p1"></div>
+    <div class="particle p2"></div>
+    <div class="particle p3"></div>
+    <div class="particle p4"></div>
+    <div class="particle p5"></div>
+    <div class="particle p6"></div>
+  </div>
+
+  <div class="cta-inner container text-center">
+    <h2 class="cta-title glow-text">READY TO GO DIGITAL?</h2>
+    <p class="cta-subtext">Let's build something extraordinary together.</p>
+    
+    <div class="cta-buttons">
+      <a href="#contact" class="btn-primary large-btn">START YOUR PROJECT</a>
+      <a href="mailto:contact@example.com" class="btn-outline large-btn">BOOK A FREE CALL</a>
+    </div>
+  </div>
+</section>
+
+<style>
+  #cta {
+    padding: 140px 24px;
+    position: relative;
+    overflow: hidden;
+    border-top: 1px solid var(--blue-border);
+    border-bottom: 1px solid var(--blue-border);
+    box-shadow: inset 0 0 50px rgba(0, 95, 255, 0.1);
+  }
+
+  .mesh-bg {
+    position: absolute;
+    top: 0; left: 0; width: 200%; height: 200%;
+    background: 
+      radial-gradient(circle at 10% 20%, #050810 0%, transparent 40%),
+      radial-gradient(circle at 90% 80%, #0A0F2C 0%, transparent 40%),
+      radial-gradient(circle at 50% 50%, #001440 0%, transparent 60%);
+    z-index: 0;
+    animation: meshDistort 15s ease infinite alternate;
+  }
+
+  @keyframes meshDistort {
+    0% { transform: translate(0, 0) scale(1); }
+    100% { transform: translate(-10%, -10%) scale(1.1); }
+  }
+
+  .particles {
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    z-index: 1; pointer-events: none;
+  }
+
+  .particle {
+    position: absolute;
+    border-radius: 50%;
+    background: var(--blue-glow);
+    box-shadow: 0 0 10px var(--blue-glow);
+    animation: pulseParticle 4s infinite alternate;
+  }
+
+  .p1 { width: 4px; height: 4px; top: 20%; left: 15%; animation-delay: 0s; }
+  .p2 { width: 6px; height: 6px; top: 70%; left: 10%; animation-delay: 1s; }
+  .p3 { width: 3px; height: 3px; top: 40%; left: 80%; animation-delay: 0.5s; }
+  .p4 { width: 8px; height: 8px; top: 80%; left: 85%; animation-delay: 2s; }
+  .p5 { width: 5px; height: 5px; top: 10%; left: 60%; animation-delay: 1.5s; }
+  .p6 { width: 4px; height: 4px; top: 90%; left: 45%; animation-delay: 0.8s; }
+
+  @keyframes pulseParticle {
+    0% { opacity: 0.2; transform: scale(1); }
+    100% { opacity: 1; transform: scale(1.5); }
+  }
+
+  .cta-inner {
+    position: relative;
+    z-index: 2;
+  }
+
+  .cta-title {
+    font-family: var(--font-bebas);
+    font-size: clamp(56px, 8vw, 100px);
+    line-height: 1;
+    color: #FFF;
+    margin-bottom: 24px;
+  }
+
+  .cta-subtext {
+    font-family: var(--font-dm);
+    font-size: 20px;
+    color: var(--text-muted);
+    margin-bottom: 48px;
+  }
+
+  .cta-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+  }
+
+  .large-btn {
+    padding: 20px 40px;
+    font-size: 16px;
+  }
+
+  @media (max-width: 600px) {
+    .cta-buttons { flex-direction: column; }
+    .cta-title { margin-bottom: 16px; }
+  }
+</style>
+
+
+
+<section id="contact" class="container">
+  <div class="contact-grid">
+    
+    <!-- Left Column -->
+    <div class="contact-info">
+      <div class="section-overline contact-field-stagger">// GET IN TOUCH</div>
+      <h2 class="contact-title contact-field-stagger">LET'S TALK</h2>
+      <p class="contact-desc contact-field-stagger">Have a project in mind? We'd love to hear about it. Drop us a message and our team will get back to you within 24 hours.</p>
+
+      <div class="contact-methods">
+        <a href="mailto:contact@example.com" class="method-item contact-field-stagger" style="text-decoration:none;">
+          <div class="method-icon"><i class="fas fa-envelope"></i></div>
+          <div class="method-text">contact@example.com</div>
+        </a>
+        <a href="tel:+94700000000" class="method-item contact-field-stagger" style="text-decoration:none;">
+          <div class="method-icon"><i class="fas fa-phone"></i></div>
+          <div class="method-text">+94 7X XXX XXXX</div>
+        </a>
+        <a href="https://maps.google.com/?q=Colombo,Sri+Lanka" target="_blank" rel="noopener" class="method-item contact-field-stagger" style="text-decoration:none;">
+          <div class="method-icon"><i class="fas fa-map-pin"></i></div>
+          <div class="method-text">Colombo, Sri Lanka</div>
+        </a>
+      </div>
+
+      <div class="social-row contact-field-stagger">
+        <a href="https://www.instagram.com/prorealtorsdigitallabs" target="_blank" rel="noopener" class="social-icon"><i class="fab fa-instagram"></i></a>
+        <a href="https://www.facebook.com/prorealtorsdigitallabs" target="_blank" rel="noopener" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://www.linkedin.com/company/prorealtorsdigitallabs" target="_blank" rel="noopener" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+        <a href="https://wa.me/94700000000" target="_blank" rel="noopener" class="social-icon"><i class="fab fa-whatsapp"></i></a>
+      </div>
+    </div>
+
+    <!-- Right Column (Form) -->
+    <div class="contact-form-wrapper">
+      <form class="contact-form" action="https://api.web3forms.com/submit" method="POST" id="prdlabs-contact-form">
+        <!-- Web3Forms Configuration -->
+        <input type="hidden" name="access_key" value="">
+        <input type="hidden" name="subject" value="New Project Inquiry - Pro Realtors Digital Labs">
+        <input type="checkbox" name="botcheck" style="display: none;">
+
+        <div class="input-group contact-field-stagger">
+          <input type="text" id="fullname" name="name" required>
+          <label for="fullname">Full Name</label>
+        </div>
+        
+        <div class="input-group contact-field-stagger">
+          <input type="email" id="emailaddr" name="email" required>
+          <label for="emailaddr">Email Address</label>
+        </div>
+        
+        <div class="input-group contact-field-stagger">
+          <input type="tel" id="phonenum" name="phone" required>
+          <label for="phonenum">Phone Number</label>
+        </div>
+
+        <div class="input-group contact-field-stagger">
+          <select id="service" name="service" required>
+            <option value="" disabled selected></option>
+            <option value="website">Website Creation</option>
+            <option value="social">Social Media Management</option>
+            <option value="branding">Full Brand Identity</option>
+            <option value="logo">Logo / Business Cards</option>
+            <option value="marketing">Digital Marketing</option>
+            <option value="other">Other</option>
+          </select>
+          <label for="service">Service Required</label>
+        </div>
+
+        <div class="input-group contact-field-stagger">
+          <textarea id="brief" name="message" rows="4" required></textarea>
+          <label for="brief">Project Brief</label>
+        </div>
+
+        <button type="submit" class="btn-primary submit-btn contact-field-stagger">SEND MESSAGE &rarr;</button>
+      </form>
+    </div>
+
+  </div>
+</section>
+
+<style>
+  #contact {
+    padding: 120px 24px;
+  }
+
+  .contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+  }
+
+  .contact-title {
+    font-family: var(--font-bebas);
+    font-size: 64px;
+    color: #FFF;
+    line-height: 1;
+    margin: 16px 0 24px;
+  }
+
+  .contact-desc {
+    font-family: var(--font-dm);
+    font-size: 16px;
+    color: var(--text-muted);
+    line-height: 1.6;
+    margin-bottom: 40px;
+    max-width: 90%;
+  }
+
+  .contact-methods {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    margin-bottom: 48px;
+  }
+
+  .method-item {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    cursor: pointer;
+  }
+
+  .method-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    border: 1px solid var(--blue-border);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--blue-primary);
+    font-size: 18px;
+    transition: all 0.3s;
+  }
+
+  .method-item:hover .method-icon {
+    background: var(--blue-primary);
+    color: #FFF;
+    box-shadow: 0 0 15px var(--blue-glow);
+  }
+
+  .method-text {
+    font-family: var(--font-syne);
+    font-weight: 600;
+    font-size: 15px;
+    color: #FFF;
+  }
+
+  .social-row {
+    display: flex;
+    gap: 16px;
+  }
+
+  .social-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 1px solid var(--text-muted);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--text-muted);
+    text-decoration: none;
+    transition: all 0.3s;
+  }
+
+  .social-icon:hover {
+    color: #FFF;
+    background: var(--blue-primary);
+    border-color: var(--blue-primary);
+    transform: scale(1.1);
+  }
+
+  /* Form Styles */
+  .contact-form-wrapper {
+    background: var(--bg-surface);
+    padding: 48px;
+    border-radius: 16px;
+    border: 1px solid var(--blue-border);
+  }
+
+  .input-group {
+    position: relative;
+    margin-bottom: 32px;
+  }
+
+  .input-group input, 
+  .input-group select, 
+  .input-group textarea {
+    width: 100%;
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid var(--blue-border);
+    padding: 16px 0;
+    color: #FFF;
+    font-family: var(--font-dm);
+    font-size: 16px;
+    outline: none;
+    transition: border 0.3s;
+    appearance: none;
+  }
+
+  .input-group textarea {
+    resize: vertical;
+  }
+
+  .input-group select option {
+    background: var(--bg-surface);
+    color: #FFF;
+  }
+
+  .input-group label {
+    position: absolute;
+    top: 16px;
+    left: 0;
+    font-family: var(--font-syne);
+    font-size: 14px;
+    color: var(--text-muted);
+    transition: all 0.3s ease;
+    pointer-events: none;
+  }
+
+  /* Floating label logic */
+  .input-group input:focus ~ label,
+  .input-group input:valid ~ label,
+  .input-group select:focus ~ label,
+  .input-group select:valid ~ label,
+  .input-group textarea:focus ~ label,
+  .input-group textarea:valid ~ label {
+    transform: translateY(-24px);
+    font-size: 11px;
+    color: var(--blue-glow);
+  }
+
+  .input-group input:focus,
+  .input-group select:focus,
+  .input-group textarea:focus {
+    border-bottom: 1px solid var(--blue-glow);
+    box-shadow: 0 1px 0 0 var(--blue-glow);
+  }
+
+  .submit-btn {
+    width: 100%;
+    display: block;
+    margin-top: 16px;
+  }
+
+  @media (max-width: 900px) {
+    .contact-grid { grid-template-columns: 1fr; gap: 60px; }
+    .contact-form-wrapper { padding: 32px 24px; }
+  }
+</style>
+
+
+
+<footer id="footer">
+  <div class="footer-top-line"></div>
+  
+  <div class="container">
+    <div class="footer-grid">
+      
+      <!-- COL 1 -->
+      <div class="footer-col brand-col">
+        <div class="footer-logo">PRDL</div>
+        <div class="footer-logo-sub">PRO REALTORS DIGITAL LABS</div>
+        <div class="footer-tagline">"We Build Digital Empires"</div>
+        <p class="footer-desc">Your strategic partner in navigating and dominating the digital landscape. Est. 2024.</p>
+      </div>
+
+      <!-- COL 2 -->
+      <div class="footer-col">
+        <h4 class="footer-heading">SERVICES</h4>
+        <ul class="footer-links">
+          <li><a href="#services">Web Design</a></li>
+          <li><a href="#services">Social Media</a></li>
+          <li><a href="#services">Logo Design</a></li>
+          <li><a href="#services">Business Cards</a></li>
+          <li><a href="#services">Brand Identity</a></li>
+          <li><a href="#services">Digital Marketing</a></li>
+        </ul>
+      </div>
+
+      <!-- COL 3 -->
+      <div class="footer-col">
+        <h4 class="footer-heading">COMPANY</h4>
+        <ul class="footer-links">
+          <li><a href="#hero">About Us</a></li>
+          <li><a href="#portfolio">Our Work</a></li>
+          <li><a href="#process-section">Process</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- COL 4 -->
+      <div class="footer-col">
+        <h4 class="footer-heading">STAY UPDATED</h4>
+        <p class="newsletter-sub">Subscribe to our newsletter for the latest digital trends and agency news.</p>
+        <form class="newsletter-form">
+          <input type="email" placeholder="Email Address" required>
+          <button type="submit" class="btn-primary compact-btn">SUBSCRIBE</button>
+        </form>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <div class="copyright">&copy; 2024 Pro Realtors Digital Labs. All rights reserved.</div>
+      <div class="legal-links">
+        <a href="privacy.html">Privacy Policy</a>
+        <span class="separator">|</span>
+        <a href="terms.html">Terms of Service</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<style>
+  #footer {
+    background-color: #030508;
+    padding: 80px 0 32px;
+    position: relative;
+  }
+
+  .footer-top-line {
+    position: absolute;
+    top: 0; left: 0;
+    height: 2px;
+    width: 0%; /* Add GSAP to animate to 100% on enter */
+    background: linear-gradient(to right, var(--blue-primary), var(--blue-glow), transparent);
+    animation: expandLine 2s forwards ease-out;
+  }
+
+  /* Basic fallback animation if GSAP not bound specifically */
+  @keyframes expandLine { to { width: 100%; } }
+
+  .footer-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1.5fr;
+    gap: 40px;
+    margin-bottom: 60px;
+  }
+
+  .footer-col {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .footer-logo {
+    font-family: var(--font-bebas);
+    font-size: 48px;
+    color: var(--blue-glow);
+    text-shadow: 0 0 15px rgba(0, 207, 255, 0.4);
+    line-height: 1;
+  }
+
+  .footer-logo-sub {
+    font-family: var(--font-mono);
+    font-size: 10px;
+    color: var(--text-muted);
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+  }
+
+  .footer-tagline {
+    font-family: var(--font-dm);
+    font-style: italic;
+    color: var(--text-muted);
+    font-size: 15px;
+    margin-bottom: 16px;
+  }
+
+  .footer-desc {
+    font-family: var(--font-dm);
+    font-size: 14px;
+    color: var(--text-muted);
+    line-height: 1.6;
+    max-width: 250px;
+  }
+
+  .footer-heading {
+    font-family: var(--font-syne);
+    font-weight: 700;
+    font-size: 14px;
+    color: var(--blue-primary);
+    margin-bottom: 24px;
+    letter-spacing: 1px;
+  }
+
+  .footer-links {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .footer-links a {
+    text-decoration: none;
+    font-family: var(--font-dm);
+    font-size: 14px;
+    color: var(--text-primary);
+    transition: all 0.3s;
+    display: inline-block;
+  }
+
+  .footer-links a:hover {
+    color: var(--blue-glow);
+    transform: translateX(4px);
+  }
+
+  .newsletter-sub {
+    font-family: var(--font-dm);
+    font-size: 14px;
+    color: var(--text-muted);
+    line-height: 1.6;
+    margin-bottom: 16px;
+  }
+
+  .newsletter-form {
+    display: flex;
+    gap: 8px;
+  }
+
+  .newsletter-form input {
+    flex: 1;
+    background: rgba(255,255,255,0.05);
+    border: 1px solid var(--blue-border);
+    padding: 12px 16px;
+    color: #FFF;
+    font-family: var(--font-dm);
+    font-size: 14px;
+    border-radius: 4px;
+    outline: none;
+  }
+
+  .newsletter-form input:focus {
+    border-color: var(--blue-glow);
+  }
+
+  .compact-btn {
+    padding: 12px 16px;
+    font-size: 12px;
+    border-radius: 4px;
+  }
+
+  .footer-bottom {
+    border-top: 1px solid var(--blue-border);
+    padding-top: 32px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .copyright, .legal-links a, .separator {
+    font-family: var(--font-dm);
+    font-size: 13px;
+    color: var(--text-muted);
+    text-decoration: none;
+  }
+
+  .legal-links a:hover {
+    color: var(--blue-glow);
+  }
+
+  .separator {
+    margin: 0 8px;
+  }
+
+  @media (max-width: 900px) {
+    .footer-grid { grid-template-columns: 1fr 1fr; }
+  }
+
+  @media (max-width: 600px) {
+    .footer-grid { grid-template-columns: 1fr; gap: 40px; }
+    .footer-bottom { flex-direction: column; gap: 16px; text-align: center; }
+    .newsletter-form { flex-direction: column; }
+  }
+</style>
+
+
+
+<!-- Cookie Consent Banner -->
+<div id="cookie-consent-banner" style="display:none; position:fixed; bottom:0; left:0; right:0; background:rgba(5,8,16,0.97); border-top:1px solid rgba(0,102,255,0.3); padding:20px 24px; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:16px; z-index:99000; backdrop-filter:blur(10px);">
+  <p style="font-family:'DM Sans',sans-serif; font-size:14px; color:rgba(255,255,255,0.7); margin:0; max-width:600px;">
+    We use cookies to enhance your browsing experience and analyze site traffic. By clicking Accept, you consent to our use of cookies.
+    <a href="privacy.html" style="color:#00CFFF; text-decoration:underline;">Privacy Policy</a>
+  </p>
+  <div style="display:flex; gap:12px;">
+    <button id="cookie-btn-decline" style="background:transparent; border:1px solid rgba(255,255,255,0.2); color:rgba(255,255,255,0.6); padding:10px 20px; border-radius:4px; font-family:'DM Sans',sans-serif; font-size:13px; cursor:pointer;">Decline</button>
+    <button id="cookie-btn-accept" style="background:var(--blue-primary); border:none; color:#FFF; padding:10px 20px; border-radius:4px; font-family:'DM Sans',sans-serif; font-size:13px; cursor:pointer; font-weight:600;">Accept All</button>
+  </div>
+</div>
+
+<!-- Project Case Study Modal -->
+<div id="project-modal" class="modal-overlay" style="display:none;" aria-modal="true" role="dialog">
+  <div class="modal-console">
+    <button class="modal-close-btn" id="modal-close-btn"><i class="fas fa-times"></i></button>
+    <div class="modal-hud-bar">
+      <div class="window-dots"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span></div>
+      <div class="tech-title" id="modal-hud-title">CASE_STUDY // LOADING...</div>
+      <div class="tech-status"><span class="status-pulse"></span><span>LIVE</span></div>
+    </div>
+    <div class="modal-body-grid">
+      <div class="modal-left-panel">
+        <div class="modal-project-img-wrapper">
+          <img id="modal-project-img" src="" alt="Project Screenshot" class="modal-project-img">
+        </div>
+        <div class="modal-metric-block">
+          <div class="modal-metric-num" id="modal-metric-num">--</div>
+          <div class="modal-metric-lbl" id="modal-metric-label">--</div>
+          <div class="modal-gauge-track"><div class="modal-gauge-fill" id="modal-gauge-fill"></div></div>
+        </div>
+      </div>
+      <div class="modal-right-panel">
+        <span class="modal-category-badge" id="modal-category">--</span>
+        <h2 class="modal-title" id="modal-title">--</h2>
+        <div class="modal-section-label">// CHALLENGE</div>
+        <p class="modal-text" id="modal-challenge">--</p>
+        <div class="modal-section-label">// OUR SOLUTION</div>
+        <p class="modal-text" id="modal-solution">--</p>
+        <a class="modal-launch-btn" id="modal-launch-btn" href="#" target="_blank" rel="noopener noreferrer">EXECUTE LIVE SYSTEM</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<style>
+  .modal-overlay {
+    position: fixed; inset: 0;
+    background: rgba(0,0,0,0.85);
+    backdrop-filter: blur(10px);
+    z-index: 99999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    animation: fadeInOverlay 0.3s ease;
+  }
+  @keyframes fadeInOverlay { from { opacity:0; } to { opacity:1; } }
+  .modal-console {
+    background: linear-gradient(145deg, rgba(5,12,30,0.98) 0%, rgba(8,18,45,0.98) 100%);
+    border: 1px solid rgba(0,102,255,0.4);
+    border-radius: 16px;
+    max-width: 960px;
+    width: 100%;
+    max-height: 90vh;
+    overflow-y: auto;
+    position: relative;
+    box-shadow: 0 0 60px rgba(0,95,255,0.3);
+    animation: slideUpModal 0.4s cubic-bezier(0.4,0,0.2,1);
+  }
+  @keyframes slideUpModal { from { opacity:0; transform:translateY(40px); } to { opacity:1; transform:translateY(0); } }
+  .modal-close-btn {
+    position: absolute; top: 52px; right: 20px;
+    background: transparent; border: 1px solid rgba(255,255,255,0.2);
+    color: #FFF; width: 32px; height: 32px; border-radius: 50%;
+    cursor: pointer; z-index: 10; font-size: 13px;
+    transition: all 0.2s;
+  }
+  .modal-close-btn:hover { background: rgba(255,0,0,0.2); border-color: rgba(255,0,0,0.5); }
+  .modal-hud-bar {
+    display: flex; align-items: center; gap: 20px;
+    padding: 14px 20px;
+    border-bottom: 1px solid rgba(0,102,255,0.15);
+    background: rgba(5,12,30,0.6);
+    border-radius: 16px 16px 0 0;
+  }
+  .modal-body-grid {
+    display: grid; grid-template-columns: 1fr 1.4fr; gap: 0;
+  }
+  .modal-left-panel {
+    padding: 32px 24px;
+    border-right: 1px solid rgba(0,102,255,0.12);
+    display: flex; flex-direction: column; gap: 24px;
+  }
+  .modal-project-img-wrapper {
+    border-radius: 10px; overflow: hidden;
+    border: 1px solid rgba(0,102,255,0.2);
+    background: #000;
+  }
+  .modal-project-img { width: 100%; display: block; }
+  .modal-metric-block {
+    background: rgba(0,102,255,0.06); border: 1px solid rgba(0,102,255,0.15);
+    border-radius: 10px; padding: 20px; text-align: center;
+  }
+  .modal-metric-num {
+    font-family: var(--font-bebas); font-size: 48px;
+    color: var(--blue-glow); text-shadow: 0 0 20px rgba(0,207,255,0.4);
+    line-height: 1;
+  }
+  .modal-metric-lbl {
+    font-family: var(--font-mono); font-size: 11px;
+    color: var(--text-muted); margin: 8px 0 16px; line-height: 1.5;
+  }
+  .modal-gauge-track {
+    height: 4px; background: rgba(255,255,255,0.1);
+    border-radius: 4px; overflow: hidden;
+  }
+  .modal-gauge-fill {
+    height: 100%; background: linear-gradient(to right, var(--blue-primary), var(--blue-glow));
+    border-radius: 4px; transition: width 1s ease;
+    box-shadow: 0 0 8px rgba(0,207,255,0.5);
+  }
+  .modal-right-panel { padding: 32px 32px 32px 28px; }
+  .modal-category-badge {
+    font-family: var(--font-mono); font-size: 11px; color: var(--blue-glow);
+    background: rgba(0,207,255,0.08); border: 1px solid rgba(0,207,255,0.2);
+    padding: 4px 10px; border-radius: 20px; display: inline-block; margin-bottom: 12px;
+  }
+  .modal-title {
+    font-family: var(--font-bebas); font-size: 42px; color: #FFF;
+    margin-bottom: 24px; line-height: 1.1;
+  }
+  .modal-section-label {
+    font-family: var(--font-mono); font-size: 10px; color: var(--blue-glow);
+    letter-spacing: 2px; margin-bottom: 8px;
+  }
+  .modal-text {
+    font-family: var(--font-dm); font-size: 14px; color: var(--text-muted);
+    line-height: 1.7; margin-bottom: 24px;
+  }
+  .modal-launch-btn {
+    display: inline-block; background: var(--blue-primary);
+    color: #FFF; text-decoration: none; font-family: var(--font-mono);
+    font-size: 13px; padding: 14px 28px; border-radius: 6px;
+    transition: all 0.3s; letter-spacing: 1px;
+  }
+  .modal-launch-btn:hover {
+    background: var(--blue-glow); color: #000;
+    box-shadow: 0 0 20px rgba(0,207,255,0.5);
+  }
+  @media (max-width: 768px) {
+    .modal-body-grid { grid-template-columns: 1fr; }
+    .modal-left-panel { border-right: none; border-bottom: 1px solid rgba(0,102,255,0.12); }
+    .modal-right-panel { padding: 24px; }
+    .modal-title { font-size: 32px; }
+  }
+</style>
+
+<!-- Scripts -->
+<script src="js/threejs-hero.js?v=2.0" defer></script>
+<script src="js/animations.js?v=2.0" defer></script>
+<script src="js/cursor.js?v=2.0" defer></script>
+<script src="js/3d-portfolio.js?v=6.0" defer></script>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+    // Cookie Consent
+    var banner = document.getElementById('cookie-consent-banner');
+    var acceptBtn = document.getElementById('cookie-btn-accept');
+    var declineBtn = document.getElementById('cookie-btn-decline');
+    
+    if (banner && !localStorage.getItem('cookieConsent')) {
+      setTimeout(function() { banner.style.display = 'flex'; }, 2000);
+    }
+    if (acceptBtn) {
+      acceptBtn.addEventListener('click', function() {
+        localStorage.setItem('cookieConsent', 'accepted');
+        banner.style.display = 'none';
+      });
+    }
+    if (declineBtn) {
+      declineBtn.addEventListener('click', function() {
+        localStorage.setItem('cookieConsent', 'declined');
+        banner.style.display = 'none';
+      });
+    }
+    
+    // Dynamic copyright year
+    var cpYear = document.querySelector('.copyright');
+    if (cpYear) cpYear.innerHTML = '&copy; ' + new Date().getFullYear() + ' Pro Realtors Digital Labs. All rights reserved.';
+    
+    // Contact Form Submission (Web3Forms AJAX flow)
+    const contactForm = document.getElementById('prdlabs-contact-form');
+    if (contactForm) {
+      contactForm.addEventListener('submit', function(e) {
+        e.preventDefault();
+        
+        const submitBtn = contactForm.querySelector('.submit-btn');
+        if (!submitBtn || submitBtn.disabled) return;
+        const accessKey = contactForm.elements.namedItem('access_key');
+        if (!accessKey || !accessKey.value.trim() || accessKey.value.includes('YOUR_')) {
+          showFormError('Message not sent. Online submissions are unavailable. Please contact contact@example.com or +94 7X XXX XXXX. Your brief has been kept.');
+          return;
+        }
+        const existingError = contactForm.querySelector('.form-error-banner');
+        if (existingError) existingError.remove();
+        const originalBtnText = submitBtn.innerHTML;
+        submitBtn.disabled = true;
+        submitBtn.innerHTML = '<span class="status-pulse" style="background: #00cfff;"></span> TRANSMITTING BRIEF...';
+        
+        const formData = new FormData(contactForm);
+        const json = JSON.stringify(Object.fromEntries(formData));
+        
+        fetch('https://api.web3forms.com/submit', {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            'Accept': 'application/json'
+          },
+          body: json,
+          signal: AbortSignal.timeout(20000)
+        })
+        .then(async (response) => {
+          let res = await response.json();
+          if (response.ok && res.success === true) {
+            showFormSuccess();
+          } else {
+            showFormError(res.message || 'System uplink failure. Code 400.');
+            submitBtn.disabled = false;
+            submitBtn.innerHTML = originalBtnText;
+          }
+        })
+        .catch(error => {
+          console.error(error);
+          showFormError('Network transport offline. Code 500.');
+          submitBtn.disabled = false;
+          submitBtn.innerHTML = originalBtnText;
+        });
+      });
+    }
+
+    function showFormSuccess() {
+      const wrapper = document.querySelector('.contact-form-wrapper');
+      if (wrapper) {
+        wrapper.style.opacity = '0';
+        setTimeout(function() {
+          wrapper.innerHTML = `
+            <div class="hud-feedback-success" style="text-align: center; padding: 40px 20px; font-family: var(--font-syne);">
+              <div class="feedback-icon" style="font-size: 64px; color: #27C93F; margin-bottom: 24px; text-shadow: 0 0 20px rgba(39,201,63,0.4);"><i class="fas fa-satellite-dish"></i></div>
+              <div class="feedback-label" style="font-family: var(--font-mono); font-size: 11px; color: #27C93F; letter-spacing: 2px; margin-bottom: 8px;">// UPLINK SECURED</div>
+              <h3 style="font-family: var(--font-bebas); font-size: 36px; color: #FFF; margin-bottom: 16px; letter-spacing: 2px;">TRANSMISSION SUCCESSFUL</h3>
+              <p style="font-family: var(--font-dm); font-size: 15px; color: var(--text-muted); line-height: 1.6; margin-bottom: 32px; max-width: 380px; margin-left: auto; margin-right: auto;">
+                Your project brief has been accepted by our contact service. Thank you for getting in touch.
+              </p>
+              <a href="#" class="btn-outline compact-btn reset-form-btn" style="display: inline-block;">SEND ANOTHER BRIEF &rarr;</a>
+            </div>
+          `;
+          wrapper.style.transition = 'opacity 0.5s ease';
+          wrapper.style.opacity = '1';
+          
+          const resetBtn = wrapper.querySelector('.reset-form-btn');
+          resetBtn.addEventListener('click', function(e) {
+            e.preventDefault();
+            location.reload();
+          });
+        }, 400);
+      }
+    }
+
+    function showFormError(errorMsg) {
+      const errorContainer = document.createElement('div');
+      errorContainer.className = 'form-error-banner';
+      errorContainer.style.cssText = 'background: rgba(255, 68, 68, 0.1); border: 1px solid rgba(255, 68, 68, 0.3); color: #ff4444; font-family: var(--font-mono); font-size: 12px; padding: 16px; border-radius: 8px; margin-bottom: 24px; text-align: center;';
+      errorContainer.setAttribute('role', 'alert');
+      errorContainer.textContent = errorMsg;
+      
+      const form = document.getElementById('prdlabs-contact-form');
+      const existingError = form.querySelector('.form-error-banner');
+      if (existingError) existingError.remove();
+      
+      form.insertBefore(errorContainer, form.firstChild);
+    }
+  });
+</script>
+
+</body>
+</html>

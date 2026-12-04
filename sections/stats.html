@@ -1,0 +1,106 @@
+<section id="stats">
+  <div class="container stats-grid">
+    <div class="stat-block">
+      <div class="stat-number">
+        <span class="counter" data-target="120">0</span><span class="stat-suffix">+</span>
+      </div>
+      <div class="stat-label">PROJECTS DELIVERED</div>
+    </div>
+    
+    <div class="stat-block">
+      <div class="stat-number">
+        <span class="counter" data-target="95">0</span><span class="stat-suffix">%</span>
+      </div>
+      <div class="stat-label">CLIENT SATISFACTION</div>
+    </div>
+
+    <div class="stat-block">
+      <div class="stat-number">
+        <span class="counter" data-target="50">0</span><span class="stat-suffix">+</span>
+      </div>
+      <div class="stat-label">BRANDS BUILT</div>
+    </div>
+
+    <div class="stat-block">
+      <div class="stat-number">
+        <span class="counter" data-target="3">0</span><span class="stat-suffix">x</span>
+      </div>
+      <div class="stat-label">AVERAGE ROI GROWTH</div>
+    </div>
+  </div>
+</section>
+
+<style>
+  #stats {
+    background-color: var(--bg-navy);
+    padding: 80px 0;
+  }
+
+  .stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+  }
+
+  .stat-block {
+    text-align: center;
+    border-top: 3px solid var(--blue-primary);
+    padding-top: 24px;
+    position: relative;
+  }
+
+  /* To animate the border */
+  .stat-block::before {
+    content: "";
+    position: absolute;
+    top: -3px;
+    left: 0;
+    height: 3px;
+    width: 0%;
+    background-color: var(--blue-glow);
+    transition: width 1.5s ease-out;
+  }
+
+  #stats.in-view .stat-block::before {
+    width: 100%;
+  }
+
+  .stat-block {
+    border-top: 3px solid transparent; /* Hide original so pseudo element shows */
+  }
+
+  .stat-number {
+    font-family: var(--font-bebas);
+    font-size: 80px;
+    color: var(--blue-glow);
+    text-shadow: 0 0 20px rgba(0, 207, 255, 0.4);
+    line-height: 1;
+    margin-bottom: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: baseline;
+  }
+  
+  .stat-suffix {
+    font-size: 60px; /* Slightly smaller than number */
+    margin-left: 4px;
+  }
+
+  .stat-label {
+    font-family: var(--font-syne);
+    font-size: 14px;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+  }
+
+  @media (max-width: 900px) {
+    .stats-grid { grid-template-columns: repeat(2, 1fr); gap: 60px; }
+  }
+
+  @media (max-width: 500px) {
+    .stats-grid { gap: 40px 20px; }
+    .stat-number { font-size: 60px; }
+    .stat-suffix { font-size: 44px; }
+  }
+</style>

@@ -1,0 +1,254 @@
+<section id="testimonials" class="container">
+  <div class="section-header text-center">
+    <div class="section-overline">// FEEDBACK</div>
+    <h2 class="section-title">WHAT CLIENTS SAY</h2>
+  </div>
+
+  <div class="testimonial-carousel-wrapper">
+    <div class="radial-glow-bg"></div>
+    
+    <div class="testimonial-cards">
+      <!-- Card 1 -->
+      <div class="testimonial-card active">
+        <div class="quote-mark">"</div>
+        <div class="stars">
+          <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+        </div>
+        <p class="quote-text">Honestly, the team just got it. They rebuilt our website and within weeks we were getting proper inquiries from Google. Super responsive, no drama, and the site looks class. Highly recommend.</p>
+        <div class="client-info">
+          <div class="client-avatar">NP</div>
+          <div class="client-details">
+            <div class="client-name">Nimal Perera</div>
+            <div class="client-role">Director, Perera Real Estate — Colombo</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="testimonial-card">
+        <div class="quote-mark">"</div>
+        <div class="stars">
+          <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+        </div>
+        <p class="quote-text">Our branding was all over the place before these guys came in. Now we've got a clean logo, a proper colour palette and our Instagram actually looks like it belongs to one company. Worth every rupee.</p>
+        <div class="client-info">
+          <div class="client-avatar">DF</div>
+          <div class="client-details">
+            <div class="client-name">Dilani Fernando</div>
+            <div class="client-role">Founder, Hill Country Homes — Kandy</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="testimonial-card">
+        <div class="quote-mark">"</div>
+        <div class="stars">
+          <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+        </div>
+        <p class="quote-text">They handle all our social media now and the difference is night and day. Engagement is up, the feed looks sharp, and they actually understand the Sri Lankan market instead of copying some foreign template.</p>
+        <div class="client-info">
+          <div class="client-avatar">RS</div>
+          <div class="client-details">
+            <div class="client-name">Roshan Silva</div>
+            <div class="client-role">Managing Partner, Silva Properties — Galle</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="carousel-dots">
+      <div class="dot active" data-index="0"></div>
+      <div class="dot" data-index="1"></div>
+      <div class="dot" data-index="2"></div>
+    </div>
+  </div>
+</section>
+
+<style>
+  #testimonials {
+    padding: 120px 24px;
+  }
+
+  .testimonial-carousel-wrapper {
+    position: relative;
+    max-width: 800px;
+    margin: 0 auto;
+  }
+
+  .radial-glow-bg {
+    position: absolute;
+    top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+    width: 100%; height: 100%;
+    background: radial-gradient(circle, rgba(0, 95, 255, 0.15) 0%, transparent 70%);
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  .testimonial-cards {
+    position: relative;
+    height: 400px; /* fixed height for absolute positioned cards */
+    z-index: 1;
+  }
+
+  .testimonial-card {
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    background: rgba(13, 17, 23, 0.85);
+    backdrop-filter: blur(20px);
+    border: 1px solid var(--blue-border);
+    border-radius: 16px;
+    padding: 48px;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(20px) scale(0.95);
+    transition: all 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+    overflow: hidden;
+  }
+
+  .testimonial-card.active {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0) scale(1);
+    z-index: 2;
+  }
+
+  .quote-mark {
+    position: absolute;
+    top: -20px;
+    left: 20px;
+    font-family: var(--font-bebas);
+    font-size: 160px;
+    color: var(--blue-primary);
+    opacity: 0.2;
+    line-height: 1;
+    pointer-events: none;
+  }
+
+  .stars {
+    color: #FFD700;
+    margin-bottom: 24px;
+    position: relative;
+    z-index: 1;
+  }
+
+  .quote-text {
+    font-family: var(--font-dm);
+    font-style: italic;
+    font-size: 20px;
+    line-height: 1.7;
+    color: var(--text-primary);
+    margin-bottom: 40px;
+    position: relative;
+    z-index: 1;
+  }
+
+  .client-info {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    position: relative;
+    z-index: 1;
+  }
+
+  .client-avatar {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--blue-primary), var(--blue-accent));
+    border: 2px solid var(--blue-primary);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: var(--font-syne);
+    font-weight: 700;
+    color: #FFF;
+    font-size: 16px;
+  }
+
+  .client-name {
+    font-family: var(--font-syne);
+    font-weight: 700;
+    font-size: 16px;
+    color: #FFF;
+  }
+
+  .client-role {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    color: var(--text-muted);
+    margin-top: 4px;
+  }
+
+  .carousel-dots {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 30px;
+    position: relative;
+    z-index: 2;
+  }
+
+  .dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: var(--blue-border);
+    cursor: pointer;
+    transition: all 0.3s;
+  }
+
+  .dot.active {
+    background: var(--blue-glow);
+    transform: scale(1.3);
+    box-shadow: 0 0 10px var(--blue-glow);
+  }
+
+  @media (max-width: 600px) {
+    .testimonial-cards { height: 480px; }
+    .testimonial-card { padding: 32px 24px; }
+    .quote-text { font-size: 16px; }
+  }
+</style>
+
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    const cards = document.querySelectorAll('.testimonial-card');
+    const dots = document.querySelectorAll('.carousel-dots .dot');
+    let currentIndex = 0;
+    let interval;
+
+    const showCard = (index) => {
+      cards.forEach(c => c.classList.remove('active'));
+      dots.forEach(d => d.classList.remove('active'));
+      
+      cards[index].classList.add('active');
+      dots[index].classList.add('active');
+      currentIndex = index;
+    };
+
+    const nextCard = () => {
+      let nextIndex = (currentIndex + 1) % cards.length;
+      showCard(nextIndex);
+    };
+
+    const startCarousel = () => {
+      interval = setInterval(nextCard, 4000);
+    };
+
+    const stopCarousel = () => {
+      clearInterval(interval);
+    };
+
+    dots.forEach((dot, index) => {
+      dot.addEventListener('click', () => {
+        stopCarousel();
+        showCard(index);
+        startCarousel();
+      });
+    });
+
+    startCarousel();
+  });
+</script>

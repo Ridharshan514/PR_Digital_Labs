@@ -1,0 +1,208 @@
+<nav id="navbar">
+  <div class="container navbar-container">
+    
+    <div class="nav-left">
+      <a href="#" class="nav-logo">
+        <div class="logo-text">PRDL</div>
+        <div class="logo-subtext">PRO REALTORS DIGITAL LABS</div>
+      </a>
+    </div>
+
+    <div class="nav-center desktop-only">
+      <ul class="nav-links">
+        <li><a href="#hero" class="active">HOME</a></li>
+        <li><a href="#portfolio">PORTFOLIO</a></li>
+        <li><a href="#process-section">PROCESS</a></li>
+        <li><a href="#pricing">PRICING</a></li>
+        <li><a href="#services">SERVICES</a></li>
+        <li><a href="#testimonials">TESTIMONIALS</a></li>
+        <li><a href="#contact">CONTACT</a></li>
+      </ul>
+    </div>
+
+    <div class="nav-right desktop-only">
+      <a href="#contact" class="btn-outline">START PROJECT</a>
+    </div>
+
+    <div class="mobile-only hamburger" onclick="toggleMobileMenu()">
+      <i class="fas fa-bars"></i>
+    </div>
+  </div>
+</nav>
+
+<!-- Mobile Overlay Menu -->
+<div id="mobile-menu" class="mobile-menu-overlay">
+  <div class="close-menu" onclick="toggleMobileMenu()">
+    <i class="fas fa-times"></i>
+  </div>
+  <ul class="mobile-nav-links">
+    <li><a href="#hero" onclick="toggleMobileMenu()">HOME</a></li>
+    <li><a href="#portfolio" onclick="toggleMobileMenu()">PORTFOLIO</a></li>
+    <li><a href="#process-section" onclick="toggleMobileMenu()">PROCESS</a></li>
+    <li><a href="#pricing" onclick="toggleMobileMenu()">PRICING</a></li>
+    <li><a href="#services" onclick="toggleMobileMenu()">SERVICES</a></li>
+    <li><a href="#testimonials" onclick="toggleMobileMenu()">TESTIMONIALS</a></li>
+    <li><a href="#contact" onclick="toggleMobileMenu()">CONTACT</a></li>
+  </ul>
+</div>
+
+<style>
+  #navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 9000;
+    padding: 20px 0;
+    transition: all 0.3s ease;
+  }
+
+  #navbar.scrolled {
+    background-color: rgba(5, 8, 16, 0.95);
+    backdrop-filter: blur(20px);
+    border-bottom: 1px solid var(--blue-border);
+    padding: 15px 0;
+  }
+
+  .navbar-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .nav-logo {
+    text-decoration: none;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .logo-text {
+    font-family: var(--font-bebas);
+    font-size: 28px;
+    color: var(--blue-glow);
+    text-shadow: 0 0 10px rgba(0, 207, 255, 0.4);
+    line-height: 1;
+  }
+
+  .logo-subtext {
+    font-family: var(--font-mono);
+    font-size: 9px;
+    color: var(--text-muted);
+    letter-spacing: 1px;
+    margin-top: 2px;
+  }
+
+  .nav-links {
+    list-style: none;
+    display: flex;
+    gap: 32px;
+  }
+
+  .nav-links a {
+    font-family: var(--font-syne);
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #FFFFFF;
+    text-decoration: none;
+    position: relative;
+    display: inline-block;
+    overflow: hidden;
+  }
+
+  .nav-links a::after {
+    content: attr(data-text);
+    position: absolute;
+    left: 0;
+    top: 100%;
+    color: var(--blue-primary);
+    transition: transform 0.3s ease;
+  }
+
+  .nav-links a:hover {
+    color: var(--blue-primary);
+    transform: translateY(-2px);
+  }
+
+  .nav-links a.active {
+    color: var(--blue-primary);
+  }
+
+  .desktop-only {
+    display: flex;
+  }
+
+  .mobile-only {
+    display: none;
+  }
+
+  .hamburger {
+    color: #FFF;
+    font-size: 24px;
+  }
+
+  /* Mobile Overlay */
+  .mobile-menu-overlay {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 100vw;
+    height: 100vh;
+    background-color: rgba(5, 8, 16, 0.98);
+    backdrop-filter: blur(10px);
+    z-index: 9001;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    transition: right 0.4s ease;
+  }
+
+  .mobile-menu-overlay.open {
+    right: 0;
+  }
+
+  .close-menu {
+    position: absolute;
+    top: 30px;
+    right: 30px;
+    font-size: 30px;
+    color: #FFF;
+  }
+
+  .mobile-nav-links {
+    list-style: none;
+    text-align: center;
+  }
+
+  .mobile-nav-links li {
+    margin: 20px 0;
+    opacity: 0;
+    transform: translateX(20px);
+    transition: all 0.3s ease;
+  }
+
+  .mobile-menu-overlay.open .mobile-nav-links li {
+    opacity: 1;
+    transform: translateX(0);
+  }
+
+  .mobile-nav-links a {
+    font-family: var(--font-bebas);
+    font-size: 40px;
+    color: #FFF;
+    text-decoration: none;
+  }
+
+  @media (max-width: 992px) {
+    .desktop-only { display: none; }
+    .mobile-only { display: block; }
+  }
+</style>
+
+<script>
+  function toggleMobileMenu() {
+    const menu = document.getElementById('mobile-menu');
+    menu.classList.toggle('open');
+  }
+</script>
