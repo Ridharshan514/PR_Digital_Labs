@@ -169,8 +169,9 @@ document.addEventListener("DOMContentLoaded", () => {
             setTimeout(() => { modalGaugeFill.style.width = data.gaugeFill; }, 300);
         }
 
-        // Show modal
+        // Show modal (toggle .open to match .modal-overlay.open in css/global.css)
         projectModal.style.display = 'flex';
+        projectModal.classList.add('open');
         document.body.style.overflow = 'hidden';
         
         // Prevent animation replay on re-open
@@ -182,6 +183,7 @@ document.addEventListener("DOMContentLoaded", () => {
     // ─── Close Modal ─────────────────────────────────────────────────────────
     const closeModal = () => {
         if (!projectModal) return;
+        projectModal.classList.remove('open');
         projectModal.style.display = 'none';
         document.body.style.overflow = '';
         activeProjectId = null;
@@ -223,7 +225,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     // Escape key
     document.addEventListener('keydown', (e) => {
-        if (e.key === 'Escape' && projectModal && projectModal.style.display === 'flex') {
+        if (e.key === 'Escape' && projectModal && projectModal.classList.contains('open')) {
             closeModal();
         }
     });
