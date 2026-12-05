@@ -329,6 +329,10 @@ a, button {
 }
 
 /* ─── Case Study Modal ─────────────────────────────────────────────────────── */
+.portfolio-card-hud[hidden] {
+  display: none !important;
+}
+
 .modal-overlay {
   position: fixed;
   inset: 0;

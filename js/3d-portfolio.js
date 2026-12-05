@@ -94,7 +94,8 @@ document.addEventListener("DOMContentLoaded", () => {
 
     // ─── Category Filter Logic ───────────────────────────────────────────────
     const filterBtns = document.querySelectorAll('.filter-btn');
-    
+    const cardHideTimers = new WeakMap();
+
     filterBtns.forEach(btn => {
         btn.addEventListener('click', () => {
             filterBtns.forEach(b => b.classList.remove('active'));
@@ -103,10 +104,17 @@ document.addEventListener("DOMContentLoaded", () => {
             const filter = btn.getAttribute('data-filter');
 
             hudCards.forEach(card => {
+                const pendingTimer = cardHideTimers.get(card);
+                if (pendingTimer) {
+                    clearTimeout(pendingTimer);
+                    cardHideTimers.delete(card);
+                }
+
                 const categoryAttr = card.getAttribute('data-category') || '';
                 const categories = categoryAttr.split(' ');
-                
+
                 if (filter === 'all' || categories.includes(filter)) {
+                    card.hidden = false;
                     card.style.display = '';
                     requestAnimationFrame(() => {
                         card.style.opacity = '0';
@@ -121,11 +129,12 @@ document.addEventListener("DOMContentLoaded", () => {
                     card.style.opacity = '0';
                     card.style.transform = 'scale(0.9) translateY(10px)';
                     card.style.transition = 'opacity 0.25s ease, transform 0.25s ease';
-                    setTimeout(() => {
-                        if (card.style.opacity === '0') {
-                            card.style.display = 'none';
-                        }
+                    const timerId = setTimeout(() => {
+                        card.style.display = 'none';
+                        card.hidden = true;
+                        cardHideTimers.delete(card);
                     }, 250);
+                    cardHideTimers.set(card, timerId);
                 }
             });
         });
