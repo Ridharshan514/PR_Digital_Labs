@@ -197,12 +197,18 @@
   @media (max-width: 992px) {
     .desktop-only { display: none; }
     .mobile-only { display: block; }
+    .mobile-only.hamburger { display: flex; }
   }
 </style>
 
 <script>
   function toggleMobileMenu() {
     const menu = document.getElementById('mobile-menu');
-    menu.classList.toggle('open');
+    const toggle = document.querySelector('.hamburger');
+    if (!menu) return;
+    const isOpen = menu.classList.toggle('open');
+    if (toggle) {
+      toggle.setAttribute('aria-expanded', String(isOpen));
+    }
   }
 </script>
