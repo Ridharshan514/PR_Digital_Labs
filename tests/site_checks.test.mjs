@@ -61,7 +61,19 @@ test('Web3Forms access_key is blank and synchronized between index.html and sect
   assert.match(contactHtml, keyPattern, 'sections/contact.html must keep access_key blank');
 });
 
-test('dev-server serves static routes and returns 404 for unknown paths', async () => {
+test('all cdnjs assets in index.html include verified SRI integrity and crossorigin attributes', () => {
+  const indexHtml = readFileSync(resolve(root, 'index.html'), 'utf8');
+  const cdnTags = indexHtml.match(/<(?:script|link)\b[^>]*cdnjs\.cloudflare\.com[^>]*>/g) || [];
+
+  assert.equal(cdnTags.length, 3, 'Expected 3 cdnjs tags in index.html');
+  for (const tag of cdnTags) {
+    assert.match(tag, /integrity="sha512-[A-Za-z0-9+/=]+"/, `Missing SHA-512 SRI on: ${tag}`);
+    assert.match(tag, /crossorigin="anonymous"/, `Missing crossorigin on: ${tag}`);
+    assert.match(tag, /referrerpolicy="no-referrer"/, `Missing referrerpolicy on: ${tag}`);
+  }
+});
+
+test('dev-server serves static routes, returns 404 for unknown paths, and survives malformed percent-encoding', async () => {
   const port = 41891;
   const child = spawn(process.execPath, ['scripts/dev-server.mjs'], {
     cwd: root,
@@ -81,6 +93,12 @@ test('dev-server serves static routes and returns 404 for unknown paths', async 
 
     const missing = await fetch(`http://127.0.0.1:${port}/nonexistent-route`);
     assert.equal(missing.status, 404);
+
+    const malformed = await fetch(`http://127.0.0.1:${port}/%E0%A4%A`);
+    assert.equal(malformed.status, 404);
+
+    const stillHealthy = await fetch(`http://127.0.0.1:${port}/`);
+    assert.equal(stillHealthy.status, 200);
   } finally {
     child.kill('SIGTERM');
   }

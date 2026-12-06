@@ -19,8 +19,13 @@ const contentTypes = {
 };
 
 function resolveFilePath(requestUrl) {
-  const url = new URL(requestUrl, `http://localhost:${port}`);
-  const pathname = decodeURIComponent(url.pathname);
+  let pathname;
+  try {
+    const url = new URL(requestUrl, `http://localhost:${port}`);
+    pathname = decodeURIComponent(url.pathname);
+  } catch {
+    return null;
+  }
   const safePath = normalize(pathname).replace(/^([/\\.])+/, '');
   const requestedPath = resolve(join(root, safePath || 'index.html'));
 
